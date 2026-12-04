@@ -1,6 +1,6 @@
 #pragma once
 /// @file editor_app.hpp
-/// @brief VAXP Text Editor — Apple-style ENKI Desktop Application Widget.
+/// @brief VAXP Text Editor — ENKI Desktop Application Widget.
 
 #include "enki/tree/widget.hpp"
 #include "enki/state/state.hpp"

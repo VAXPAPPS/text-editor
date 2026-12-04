@@ -1,9 +1,9 @@
 /// @file editor_app.cpp
-/// @brief VAXP Text Editor — Apple-style ENKI Reactive Desktop Application.
+/// @brief VAXP Text Editor — ENKI Reactive Desktop Application.
 ///
 /// Features:
 ///   - Seamless Sovereign CSD (TitleBarStyle::Sovereign) + OS-connected ThemeManager
-///   - Integrated Apple-style pill tab strip in the titlebar with active close button & '+' button
+///   - Integrated pill tab strip in the titlebar with active close button & '+' button
 ///   - D-Bus Global Menu (com.canonical.dbusmenu + com.canonical.AppMenu.Registrar)
 ///   - Multi-tab UTF-8 code & text editing with syntax highlighting, line numbers, undo/redo,
 ///     clipboard, inline Find bar, and native FilePicker dialogs
@@ -733,8 +733,8 @@ public:
         State::dispose();
     }
 
-    // ── Apple-style Pill Tab Bar (strictly bounded so Sovereign CSD buttons NEVER shift) ──
-    WidgetPtr buildAppleTabBar(const ThemeData& theme) {
+    // ── Pill Tab Bar (strictly bounded so Sovereign CSD buttons NEVER shift) ──
+    WidgetPtr buildTabBar(const ThemeData& theme) {
         const bool is_dark = theme.is_dark;
         const int total_tabs = static_cast<int>(tabs_.size());
 
@@ -914,7 +914,7 @@ public:
             track_children.push_back(std::make_shared<GestureDetector>(right_gp));
         }
 
-        // Outer Apple-style capsule track
+        // Outer capsule track
         auto tab_track = container({
             .color = is_dark ? 0x16FFFFFF : 0x0C000000,
             .border_radius = BorderRadius::circular(15.0f),
@@ -954,7 +954,7 @@ public:
         });
     }
 
-    // ── Inline Apple-style Find Bar (Ctrl+F) ──
+    // ── Inline Find Bar (Ctrl+F) ──
     WidgetPtr buildFindBar(const ThemeData& theme) {
         const bool is_dark = theme.is_dark;
         std::string match_label = find_query_.empty()
@@ -1195,7 +1195,7 @@ public:
 
             return windowFrame(WindowFrameProps{
                 .content = body,
-                .titlebar_title_widget = buildAppleTabBar(theme),
+                .titlebar_title_widget = buildTabBar(theme),
                 .title = win_title,
                 .border_radius = theme.window_radius,
                 .border_color = theme.separator,

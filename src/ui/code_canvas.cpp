@@ -129,7 +129,7 @@ std::unique_ptr<TextParagraph> buildLineParagraph(
         ts.font_size = font_size;
         ts.font_weight = 400;
         ts.italic = italic;
-        ts.font_families = {"JetBrains Mono", "SF Mono", "Fira Code", "DejaVu Sans Mono", "monospace"};
+        ts.font_families = {"JetBrains Mono", "Fira Code", "DejaVu Sans Mono", "monospace"};
         return ts;
     };
 
@@ -352,7 +352,7 @@ public:
             const float y = ctx.offset.y + kTopPadding + static_cast<float>(l) * lh - doc.scroll_y;
             const std::string& raw = doc.lineAt(l);
 
-            // Subtle active-line tint (Apple-clean, very restrained)
+            // Subtle active-line tint
             if (l == doc.cursor().line && !has_sel) {
                 Paint cur_line_p;
                 cur_line_p.setColor(is_dark ? 0x0AFFFFFF : 0x06000000);
@@ -371,7 +371,7 @@ public:
                     nts.color = (l == doc.cursor().line)
                         ? (is_dark ? 0xFFB8C0CC : 0xFF6E737D)
                         : (is_dark ? 0xFF565E6B : 0xFFB0B5BE);
-                    nts.font_families = {"JetBrains Mono", "SF Mono", "DejaVu Sans Mono", "monospace"};
+                    nts.font_families = {"JetBrains Mono", "DejaVu Sans Mono", "monospace"};
                     nb->pushStyle(nts);
                     nb->addText(std::to_string(l + 1));
                     nb->pop();

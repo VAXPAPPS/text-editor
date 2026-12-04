@@ -1,6 +1,6 @@
 [Desktop Entry]
 Name=Text Editor
-Comment=Clean Apple-style code and text editor for VAXP OS
+Comment=Fast native code and text editor for VAXP OS
 Exec=text-editor %F
 Icon=accessories-text-editor
 Terminal=false

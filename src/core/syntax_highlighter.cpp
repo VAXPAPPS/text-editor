@@ -1,5 +1,5 @@
 /// @file syntax_highlighter.cpp
-/// @brief Fast multi-language syntax tokenizer & Apple/Xcode-inspired palettes.
+/// @brief Fast multi-language syntax tokenizer & light/dark palettes.
 
 #include "core/syntax_highlighter.hpp"
 
@@ -11,12 +11,12 @@ namespace vtext {
 
 SyntaxPalette getSyntaxPalette(bool is_dark) noexcept {
     if (!is_dark) {
-        // Apple / Xcode Light palette (matches screenshot)
+        // Light palette
         return SyntaxPalette{
             .normal       = 0xFF1D1D1F,
-            .keyword      = 0xFF9B2393, // Apple magenta-purple (static, constexpr, bool, return, for, if)
-            .type         = 0xFF39659E, // Steel blue (std, string_view, size_t)
-            .function     = 0xFF2E6DA4, // Xcode function blue (isContinuationByte, isDigit)
+            .keyword      = 0xFF9B2393, // Magenta-purple
+            .type         = 0xFF39659E, // Steel blue
+            .function     = 0xFF2E6DA4, // Function blue
             .string_lit   = 0xFF3E8B45, // Rich green ("calculator.h", "+")
             .number       = 0xFF8C5A2B, // Warm amber-brown (0xC0, 0x80)
             .comment      = 0xFF8E9299, // Muted cool gray (rendered italic)
@@ -25,7 +25,7 @@ SyntaxPalette getSyntaxPalette(bool is_dark) noexcept {
         };
     }
 
-    // Apple / Xcode Dark palette
+    // Dark palette
     return SyntaxPalette{
         .normal       = 0xFFE6EDF3,
         .keyword      = 0xFFFC5FA3, // Vibrant pink-magenta

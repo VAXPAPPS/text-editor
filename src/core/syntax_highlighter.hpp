@@ -1,6 +1,6 @@
 #pragma once
 /// @file syntax_highlighter.hpp
-/// @brief Lightweight multi-language syntax tokenizer & Apple-inspired theme palettes.
+/// @brief Lightweight multi-language syntax tokenizer & theme palettes.
 
 #include "enki/rendering/color.hpp"
 

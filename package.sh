@@ -5,7 +5,7 @@ PACKAGE_NAME="text-editor"
 VERSION="0.1.0"
 ARCH="$(dpkg --print-architecture 2>/dev/null || echo amd64)"
 MAINTAINER="Vaxp"
-DESCRIPTION="Apple-style code and text editor for VAXP OS (ENKI UI Framework)"
+DESCRIPTION="Fast native code and text editor for VAXP OS (ENKI UI Framework)"
 
 BUILD_DIR="build"
 PKG_DIR="${PACKAGE_NAME}_${VERSION}_${ARCH}"
