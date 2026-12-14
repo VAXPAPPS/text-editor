@@ -1,0 +1,148 @@
+# VAXP Text Editor — Indonesian Translation (id_ID)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Text Editor"
+msgstr "Editor Teks"
+
+msgid "Opened"
+msgstr "Dibuka"
+
+msgid "Open failed"
+msgstr "Gagal membuka"
+
+msgid "Saved"
+msgstr "Disimpan"
+
+msgid "Save failed"
+msgstr "Gagal menyimpan"
+
+msgid "Find:"
+msgstr "Cari:"
+
+msgid "Type to search..."
+msgstr "Ketik untuk mencari..."
+
+msgid "No matches"
+msgstr "Tidak ada hasil"
+
+msgid "Prev"
+msgstr "Sebelumnya"
+
+msgid "Next"
+msgstr "Berikutnya"
+
+msgid "Done"
+msgstr "Selesai"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Brs {line}, Kol {col}"
+
+msgid "({count} selected)"
+msgstr "({count} dipilih)"
+
+msgid "Tabs: {count}"
+msgstr "Tab: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Spasi: {count}"
+
+msgid "Plain Text"
+msgstr "Teks Polos"
+
+msgid "File"
+msgstr "Berkas"
+
+msgid "New Tab"
+msgstr "Tab Baru"
+
+msgid "Open File..."
+msgstr "Buka Berkas..."
+
+msgid "Save"
+msgstr "Simpan"
+
+msgid "Save As..."
+msgstr "Simpan Sebagai..."
+
+msgid "Close Tab"
+msgstr "Tutup Tab"
+
+msgid "Quit"
+msgstr "Keluar"
+
+msgid "Edit"
+msgstr "Edit"
+
+msgid "Undo"
+msgstr "Urungkan"
+
+msgid "Redo"
+msgstr "Ulangi"
+
+msgid "Cut"
+msgstr "Potong"
+
+msgid "Copy"
+msgstr "Salin"
+
+msgid "Paste"
+msgstr "Tempel"
+
+msgid "Select All"
+msgstr "Pilih Semua"
+
+msgid "Duplicate Line"
+msgstr "Duplikat Baris"
+
+msgid "Find..."
+msgstr "Cari..."
+
+msgid "View"
+msgstr "Tampilan"
+
+msgid "Line Numbers"
+msgstr "Nomor Baris"
+
+msgid "Zoom In"
+msgstr "Perbesar"
+
+msgid "Zoom Out"
+msgstr "Perkecil"
+
+msgid "Actual Size"
+msgstr "Ukuran Sebenarnya"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Terang"
+
+msgid "Theme: Dark"
+msgstr "Tema: Gelap"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Monet Langsung"
+
+msgid "All Files"
+msgstr "Semua Berkas"
+
+msgid "Source & Text Files"
+msgstr "Berkas Sumber & Teks"
+
+msgid "Save File"
+msgstr "Simpan Berkas"
+
+msgid "Open Files"
+msgstr "Buka Berkas"
+
+msgid "Open File"
+msgstr "Buka Berkas"
+

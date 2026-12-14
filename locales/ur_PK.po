@@ -1,0 +1,148 @@
+# VAXP Text Editor — Urdu Translation (ur_PK)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: ur_PK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Text Editor"
+msgstr "ٹیکسٹ ایڈیٹر"
+
+msgid "Opened"
+msgstr "کھول دیا گیا"
+
+msgid "Open failed"
+msgstr "کھولنے میں ناکامی"
+
+msgid "Saved"
+msgstr "محفوظ ہو گیا"
+
+msgid "Save failed"
+msgstr "محفوظ کرنے میں ناکامی"
+
+msgid "Find:"
+msgstr "تلاش:"
+
+msgid "Type to search..."
+msgstr "تلاش کرنے کے لیے لکھیں..."
+
+msgid "No matches"
+msgstr "کوئی نتیجہ نہیں"
+
+msgid "Prev"
+msgstr "پچھلا"
+
+msgid "Next"
+msgstr "اگلا"
+
+msgid "Done"
+msgstr "مکمل"
+
+msgid "Ln {line}, Col {col}"
+msgstr "سطر {line}، کالم {col}"
+
+msgid "({count} selected)"
+msgstr "({count} منتخب)"
+
+msgid "Tabs: {count}"
+msgstr "ٹیب: {count}"
+
+msgid "Spaces: {count}"
+msgstr "اسپیس: {count}"
+
+msgid "Plain Text"
+msgstr "سادہ متن"
+
+msgid "File"
+msgstr "فائل"
+
+msgid "New Tab"
+msgstr "نیا ٹیب"
+
+msgid "Open File..."
+msgstr "فائل کھولیں..."
+
+msgid "Save"
+msgstr "محفوظ کریں"
+
+msgid "Save As..."
+msgstr "اس نام سے محفوظ کریں..."
+
+msgid "Close Tab"
+msgstr "ٹیب بند کریں"
+
+msgid "Quit"
+msgstr "بند کریں"
+
+msgid "Edit"
+msgstr "ترمیم"
+
+msgid "Undo"
+msgstr "واپس کریں"
+
+msgid "Redo"
+msgstr "دوبارہ کریں"
+
+msgid "Cut"
+msgstr "کاٹیں"
+
+msgid "Copy"
+msgstr "کاپی کریں"
+
+msgid "Paste"
+msgstr "چسپاں کریں"
+
+msgid "Select All"
+msgstr "سب منتخب کریں"
+
+msgid "Duplicate Line"
+msgstr "سطر کی نقل بنائیں"
+
+msgid "Find..."
+msgstr "تلاش کریں..."
+
+msgid "View"
+msgstr "منظر"
+
+msgid "Line Numbers"
+msgstr "سطر نمبر"
+
+msgid "Zoom In"
+msgstr "بڑا کریں"
+
+msgid "Zoom Out"
+msgstr "چھوٹا کریں"
+
+msgid "Actual Size"
+msgstr "اصل سائز"
+
+msgid "Theme: System"
+msgstr "تھیم: سسٹم"
+
+msgid "Theme: Light"
+msgstr "تھیم: ہلکا"
+
+msgid "Theme: Dark"
+msgstr "تھیم: گہرا"
+
+msgid "Theme: Live Monet"
+msgstr "تھیم: لائیو مونیٹ"
+
+msgid "All Files"
+msgstr "تمام فائلیں"
+
+msgid "Source & Text Files"
+msgstr "سورس اور ٹیکسٹ فائلیں"
+
+msgid "Save File"
+msgstr "فائل محفوظ کریں"
+
+msgid "Open Files"
+msgstr "فائلیں کھولیں"
+
+msgid "Open File"
+msgstr "فائل کھولیں"
+

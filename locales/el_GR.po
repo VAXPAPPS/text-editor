@@ -1,0 +1,148 @@
+# VAXP Text Editor — Greek Translation (el_GR)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: el_GR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Text Editor"
+msgstr "Επεξεργαστής κειμένου"
+
+msgid "Opened"
+msgstr "Ανοίχτηκε"
+
+msgid "Open failed"
+msgstr "Αποτυχία ανοίγματος"
+
+msgid "Saved"
+msgstr "Αποθηκεύτηκε"
+
+msgid "Save failed"
+msgstr "Αποτυχία αποθήκευσης"
+
+msgid "Find:"
+msgstr "Εύρεση:"
+
+msgid "Type to search..."
+msgstr "Πληκτρολογήστε για αναζήτηση..."
+
+msgid "No matches"
+msgstr "Χωρίς αποτελέσματα"
+
+msgid "Prev"
+msgstr "Προηγ."
+
+msgid "Next"
+msgstr "Επόμ."
+
+msgid "Done"
+msgstr "Τέλος"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Γραμ. {line}, Στήλ. {col}"
+
+msgid "({count} selected)"
+msgstr "({count} επιλεγμένα)"
+
+msgid "Tabs: {count}"
+msgstr "Στηλοθέτες: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Κενά: {count}"
+
+msgid "Plain Text"
+msgstr "Απλό κείμενο"
+
+msgid "File"
+msgstr "Αρχείο"
+
+msgid "New Tab"
+msgstr "Νέα καρτέλα"
+
+msgid "Open File..."
+msgstr "Άνοιγμα αρχείου..."
+
+msgid "Save"
+msgstr "Αποθήκευση"
+
+msgid "Save As..."
+msgstr "Αποθήκευση ως..."
+
+msgid "Close Tab"
+msgstr "Κλείσιμο καρτέλας"
+
+msgid "Quit"
+msgstr "Έξοδος"
+
+msgid "Edit"
+msgstr "Επεξεργασία"
+
+msgid "Undo"
+msgstr "Αναίρεση"
+
+msgid "Redo"
+msgstr "Επανάληψη"
+
+msgid "Cut"
+msgstr "Αποκοπή"
+
+msgid "Copy"
+msgstr "Αντιγραφή"
+
+msgid "Paste"
+msgstr "Επικόλληση"
+
+msgid "Select All"
+msgstr "Επιλογή όλων"
+
+msgid "Duplicate Line"
+msgstr "Διπλασιασμός γραμμής"
+
+msgid "Find..."
+msgstr "Εύρεση..."
+
+msgid "View"
+msgstr "Προβολή"
+
+msgid "Line Numbers"
+msgstr "Αριθμοί γραμμών"
+
+msgid "Zoom In"
+msgstr "Μεγέθυνση"
+
+msgid "Zoom Out"
+msgstr "Σμίκρυνση"
+
+msgid "Actual Size"
+msgstr "Πραγματικό μέγεθος"
+
+msgid "Theme: System"
+msgstr "Θέμα: Σύστημα"
+
+msgid "Theme: Light"
+msgstr "Θέμα: Φωτεινό"
+
+msgid "Theme: Dark"
+msgstr "Θέμα: Σκοτεινό"
+
+msgid "Theme: Live Monet"
+msgstr "Θέμα: Ζωντανό Monet"
+
+msgid "All Files"
+msgstr "Όλα τα αρχεία"
+
+msgid "Source & Text Files"
+msgstr "Αρχεία κώδικα και κειμένου"
+
+msgid "Save File"
+msgstr "Αποθήκευση αρχείου"
+
+msgid "Open Files"
+msgstr "Άνοιγμα αρχείων"
+
+msgid "Open File"
+msgstr "Άνοιγμα αρχείου"
+

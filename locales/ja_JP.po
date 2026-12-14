@@ -1,0 +1,148 @@
+# VAXP Text Editor — Japanese Translation (ja_JP)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: ja_JP\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Text Editor"
+msgstr "テキストエディター"
+
+msgid "Opened"
+msgstr "開きました"
+
+msgid "Open failed"
+msgstr "開けませんでした"
+
+msgid "Saved"
+msgstr "保存しました"
+
+msgid "Save failed"
+msgstr "保存できませんでした"
+
+msgid "Find:"
+msgstr "検索:"
+
+msgid "Type to search..."
+msgstr "入力して検索..."
+
+msgid "No matches"
+msgstr "一致なし"
+
+msgid "Prev"
+msgstr "前へ"
+
+msgid "Next"
+msgstr "次へ"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Ln {line}, Col {col}"
+msgstr "行 {line}, 列 {col}"
+
+msgid "({count} selected)"
+msgstr "({count} 文字選択)"
+
+msgid "Tabs: {count}"
+msgstr "タブ: {count}"
+
+msgid "Spaces: {count}"
+msgstr "スペース: {count}"
+
+msgid "Plain Text"
+msgstr "プレーンテキスト"
+
+msgid "File"
+msgstr "ファイル"
+
+msgid "New Tab"
+msgstr "新しいタブ"
+
+msgid "Open File..."
+msgstr "ファイルを開く..."
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Save As..."
+msgstr "名前を付けて保存..."
+
+msgid "Close Tab"
+msgstr "タブを閉じる"
+
+msgid "Quit"
+msgstr "終了"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Undo"
+msgstr "元に戻す"
+
+msgid "Redo"
+msgstr "やり直す"
+
+msgid "Cut"
+msgstr "切り取り"
+
+msgid "Copy"
+msgstr "コピー"
+
+msgid "Paste"
+msgstr "貼り付け"
+
+msgid "Select All"
+msgstr "すべて選択"
+
+msgid "Duplicate Line"
+msgstr "行を複製"
+
+msgid "Find..."
+msgstr "検索..."
+
+msgid "View"
+msgstr "表示"
+
+msgid "Line Numbers"
+msgstr "行番号"
+
+msgid "Zoom In"
+msgstr "拡大"
+
+msgid "Zoom Out"
+msgstr "縮小"
+
+msgid "Actual Size"
+msgstr "実際のサイズ"
+
+msgid "Theme: System"
+msgstr "テーマ: システム"
+
+msgid "Theme: Light"
+msgstr "テーマ: ライト"
+
+msgid "Theme: Dark"
+msgstr "テーマ: ダーク"
+
+msgid "Theme: Live Monet"
+msgstr "テーマ: ライブ Monet"
+
+msgid "All Files"
+msgstr "すべてのファイル"
+
+msgid "Source & Text Files"
+msgstr "ソースおよびテキストファイル"
+
+msgid "Save File"
+msgstr "ファイルを保存"
+
+msgid "Open Files"
+msgstr "ファイルを開く"
+
+msgid "Open File"
+msgstr "ファイルを開く"
+

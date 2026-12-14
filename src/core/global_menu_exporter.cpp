@@ -2,6 +2,7 @@
 /// @brief Sovereign D-Bus Global Menu exporter implementation for VAXP Text Editor.
 
 #include "core/global_menu_exporter.hpp"
+#include "core/i18n.hpp"
 
 #include <chrono>
 #include <cstring>
@@ -114,43 +115,43 @@ MenuNode build_menu_tree(const GlobalMenuState& st) {
     root.id = 0;
 
     // 1. File
-    root.children.push_back(make_sub(1, "File", {
-        make_item(101, "New Tab",      A::NewTab,     {"Control", "T"}),
-        make_item(102, "Open File...", A::OpenFile,   {"Control", "O"}),
+    root.children.push_back(make_sub(1, i18n::tr("File"), {
+        make_item(101, i18n::tr("New Tab"),      A::NewTab,     {"Control", "T"}),
+        make_item(102, i18n::tr("Open File..."), A::OpenFile,   {"Control", "O"}),
         make_sep(190),
-        make_item(103, "Save",         A::SaveFile,   {"Control", "S"}),
-        make_item(104, "Save As...",   A::SaveFileAs, {"Control", "Shift", "S"}),
+        make_item(103, i18n::tr("Save"),         A::SaveFile,   {"Control", "S"}),
+        make_item(104, i18n::tr("Save As..."),   A::SaveFileAs, {"Control", "Shift", "S"}),
         make_sep(191),
-        make_item(105, "Close Tab",    A::CloseTab,   {"Control", "W"}),
-        make_item(106, "Quit",         A::QuitApp,    {"Control", "Q"}),
+        make_item(105, i18n::tr("Close Tab"),    A::CloseTab,   {"Control", "W"}),
+        make_item(106, i18n::tr("Quit"),         A::QuitApp,    {"Control", "Q"}),
     }));
 
     // 2. Edit
-    root.children.push_back(make_sub(2, "Edit", {
-        make_item(201, "Undo",           A::Undo,          {"Control", "Z"}, st.can_undo),
-        make_item(202, "Redo",           A::Redo,          {"Control", "Shift", "Z"}, st.can_redo),
+    root.children.push_back(make_sub(2, i18n::tr("Edit"), {
+        make_item(201, i18n::tr("Undo"),           A::Undo,          {"Control", "Z"}, st.can_undo),
+        make_item(202, i18n::tr("Redo"),           A::Redo,          {"Control", "Shift", "Z"}, st.can_redo),
         make_sep(290),
-        make_item(203, "Cut",            A::Cut,           {"Control", "X"}, st.has_selection),
-        make_item(204, "Copy",           A::Copy,          {"Control", "C"}),
-        make_item(205, "Paste",          A::Paste,         {"Control", "V"}),
-        make_item(206, "Select All",     A::SelectAll,     {"Control", "A"}),
+        make_item(203, i18n::tr("Cut"),            A::Cut,           {"Control", "X"}, st.has_selection),
+        make_item(204, i18n::tr("Copy"),           A::Copy,          {"Control", "C"}),
+        make_item(205, i18n::tr("Paste"),          A::Paste,         {"Control", "V"}),
+        make_item(206, i18n::tr("Select All"),     A::SelectAll,     {"Control", "A"}),
         make_sep(291),
-        make_item(207, "Duplicate Line", A::DuplicateLine, {"Control", "D"}),
-        make_item(208, "Find...",        A::Find,          {"Control", "F"}),
+        make_item(207, i18n::tr("Duplicate Line"), A::DuplicateLine, {"Control", "D"}),
+        make_item(208, i18n::tr("Find..."),        A::Find,          {"Control", "F"}),
     }));
 
     // 3. View
-    root.children.push_back(make_sub(3, "View", {
-        make_item(301, "Line Numbers",       A::ToggleLineNumbers, {}, true, true, st.show_line_numbers),
+    root.children.push_back(make_sub(3, i18n::tr("View"), {
+        make_item(301, i18n::tr("Line Numbers"),       A::ToggleLineNumbers, {}, true, true, st.show_line_numbers),
         make_sep(390),
-        make_item(302, "Zoom In",            A::ZoomIn,    {"Control", "plus"}),
-        make_item(303, "Zoom Out",           A::ZoomOut,   {"Control", "minus"}),
-        make_item(304, "Actual Size",        A::ZoomReset, {"Control", "0"}),
+        make_item(302, i18n::tr("Zoom In"),            A::ZoomIn,    {"Control", "plus"}),
+        make_item(303, i18n::tr("Zoom Out"),           A::ZoomOut,   {"Control", "minus"}),
+        make_item(304, i18n::tr("Actual Size"),        A::ZoomReset, {"Control", "0"}),
         make_sep(391),
-        make_item(310, "Theme: System",      A::ThemeSystem, {}, true, true, st.theme_mode == 0),
-        make_item(311, "Theme: Light",       A::ThemeLight,  {}, true, true, st.theme_mode == 1),
-        make_item(312, "Theme: Dark",        A::ThemeDark,   {}, true, true, st.theme_mode == 2),
-        make_item(313, "Theme: Live Monet",  A::ThemeLive,   {}, true, true, st.theme_mode == 3),
+        make_item(310, i18n::tr("Theme: System"),      A::ThemeSystem, {}, true, true, st.theme_mode == 0),
+        make_item(311, i18n::tr("Theme: Light"),       A::ThemeLight,  {}, true, true, st.theme_mode == 1),
+        make_item(312, i18n::tr("Theme: Dark"),        A::ThemeDark,   {}, true, true, st.theme_mode == 2),
+        make_item(313, i18n::tr("Theme: Live Monet"),  A::ThemeLive,   {}, true, true, st.theme_mode == 3),
     }));
 
     return root;

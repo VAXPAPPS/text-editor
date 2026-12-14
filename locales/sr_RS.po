@@ -1,0 +1,148 @@
+# VAXP Text Editor — Serbian Translation (sr_RS)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: sr_RS\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Text Editor"
+msgstr "Уређивач текста"
+
+msgid "Opened"
+msgstr "Отворено"
+
+msgid "Open failed"
+msgstr "Отварање није успело"
+
+msgid "Saved"
+msgstr "Сачувано"
+
+msgid "Save failed"
+msgstr "Чување није успело"
+
+msgid "Find:"
+msgstr "Пронађи:"
+
+msgid "Type to search..."
+msgstr "Унесите за претрагу..."
+
+msgid "No matches"
+msgstr "Нема поклапања"
+
+msgid "Prev"
+msgstr "Претходно"
+
+msgid "Next"
+msgstr "Следеће"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Ред {line}, Кол. {col}"
+
+msgid "({count} selected)"
+msgstr "({count} изабрано)"
+
+msgid "Tabs: {count}"
+msgstr "Табулатори: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Размаци: {count}"
+
+msgid "Plain Text"
+msgstr "Обичан текст"
+
+msgid "File"
+msgstr "Датотека"
+
+msgid "New Tab"
+msgstr "Нова картица"
+
+msgid "Open File..."
+msgstr "Отвори датотеку..."
+
+msgid "Save"
+msgstr "Сачувај"
+
+msgid "Save As..."
+msgstr "Сачувај као..."
+
+msgid "Close Tab"
+msgstr "Затвори картицу"
+
+msgid "Quit"
+msgstr "Изађи"
+
+msgid "Edit"
+msgstr "Уреди"
+
+msgid "Undo"
+msgstr "Опозови"
+
+msgid "Redo"
+msgstr "Понови"
+
+msgid "Cut"
+msgstr "Исеци"
+
+msgid "Copy"
+msgstr "Копирај"
+
+msgid "Paste"
+msgstr "Налепи"
+
+msgid "Select All"
+msgstr "Изабери све"
+
+msgid "Duplicate Line"
+msgstr "Дуплирај ред"
+
+msgid "Find..."
+msgstr "Пронађи..."
+
+msgid "View"
+msgstr "Приказ"
+
+msgid "Line Numbers"
+msgstr "Бројеви редова"
+
+msgid "Zoom In"
+msgstr "Увећај"
+
+msgid "Zoom Out"
+msgstr "Умањи"
+
+msgid "Actual Size"
+msgstr "Стварна величина"
+
+msgid "Theme: System"
+msgstr "Тема: Системска"
+
+msgid "Theme: Light"
+msgstr "Тема: Светла"
+
+msgid "Theme: Dark"
+msgstr "Тема: Тамна"
+
+msgid "Theme: Live Monet"
+msgstr "Тема: Живи Моне"
+
+msgid "All Files"
+msgstr "Све датотеке"
+
+msgid "Source & Text Files"
+msgstr "Изворне и текстуалне датотеке"
+
+msgid "Save File"
+msgstr "Сачувај датотеку"
+
+msgid "Open Files"
+msgstr "Отвори датотеке"
+
+msgid "Open File"
+msgstr "Отвори датотеку"
+

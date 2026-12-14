@@ -1,0 +1,148 @@
+# VAXP Text Editor — Danish Translation (da_DK)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: da_DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Text Editor"
+msgstr "Teksteditor"
+
+msgid "Opened"
+msgstr "Åbnet"
+
+msgid "Open failed"
+msgstr "Åbning mislykkedes"
+
+msgid "Saved"
+msgstr "Gemt"
+
+msgid "Save failed"
+msgstr "Lagring mislykkedes"
+
+msgid "Find:"
+msgstr "Find:"
+
+msgid "Type to search..."
+msgstr "Skriv for at søge..."
+
+msgid "No matches"
+msgstr "Ingen resultater"
+
+msgid "Prev"
+msgstr "Forrige"
+
+msgid "Next"
+msgstr "Næste"
+
+msgid "Done"
+msgstr "Færdig"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Lnj {line}, Kol {col}"
+
+msgid "({count} selected)"
+msgstr "({count} valgt)"
+
+msgid "Tabs: {count}"
+msgstr "Tabulatorer: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Mellemrum: {count}"
+
+msgid "Plain Text"
+msgstr "Almindelig tekst"
+
+msgid "File"
+msgstr "Fil"
+
+msgid "New Tab"
+msgstr "Ny fane"
+
+msgid "Open File..."
+msgstr "Åbn fil..."
+
+msgid "Save"
+msgstr "Gem"
+
+msgid "Save As..."
+msgstr "Gem som..."
+
+msgid "Close Tab"
+msgstr "Luk fane"
+
+msgid "Quit"
+msgstr "Afslut"
+
+msgid "Edit"
+msgstr "Rediger"
+
+msgid "Undo"
+msgstr "Fortryd"
+
+msgid "Redo"
+msgstr "Gentag"
+
+msgid "Cut"
+msgstr "Klip"
+
+msgid "Copy"
+msgstr "Kopiér"
+
+msgid "Paste"
+msgstr "Sæt ind"
+
+msgid "Select All"
+msgstr "Markér alt"
+
+msgid "Duplicate Line"
+msgstr "Duplikér linje"
+
+msgid "Find..."
+msgstr "Find..."
+
+msgid "View"
+msgstr "Vis"
+
+msgid "Line Numbers"
+msgstr "Linjenumre"
+
+msgid "Zoom In"
+msgstr "Zoom ind"
+
+msgid "Zoom Out"
+msgstr "Zoom ud"
+
+msgid "Actual Size"
+msgstr "Faktisk størrelse"
+
+msgid "Theme: System"
+msgstr "Tema: System"
+
+msgid "Theme: Light"
+msgstr "Tema: Lyst"
+
+msgid "Theme: Dark"
+msgstr "Tema: Mørkt"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Live Monet"
+
+msgid "All Files"
+msgstr "Alle filer"
+
+msgid "Source & Text Files"
+msgstr "Kilde- og tekstfiler"
+
+msgid "Save File"
+msgstr "Gem fil"
+
+msgid "Open Files"
+msgstr "Åbn filer"
+
+msgid "Open File"
+msgstr "Åbn fil"
+

@@ -1,0 +1,148 @@
+# VAXP Text Editor — French Translation (fr_FR)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Text Editor"
+msgstr "Éditeur de texte"
+
+msgid "Opened"
+msgstr "Ouvert"
+
+msgid "Open failed"
+msgstr "Échec de l'ouverture"
+
+msgid "Saved"
+msgstr "Enregistré"
+
+msgid "Save failed"
+msgstr "Échec de l'enregistrement"
+
+msgid "Find:"
+msgstr "Rechercher :"
+
+msgid "Type to search..."
+msgstr "Saisissez pour rechercher..."
+
+msgid "No matches"
+msgstr "Aucun résultat"
+
+msgid "Prev"
+msgstr "Précédent"
+
+msgid "Next"
+msgstr "Suivant"
+
+msgid "Done"
+msgstr "Terminé"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Lg {line}, Col {col}"
+
+msgid "({count} selected)"
+msgstr "({count} sélectionnés)"
+
+msgid "Tabs: {count}"
+msgstr "Tabulations : {count}"
+
+msgid "Spaces: {count}"
+msgstr "Espaces : {count}"
+
+msgid "Plain Text"
+msgstr "Texte brut"
+
+msgid "File"
+msgstr "Fichier"
+
+msgid "New Tab"
+msgstr "Nouvel onglet"
+
+msgid "Open File..."
+msgstr "Ouvrir un fichier..."
+
+msgid "Save"
+msgstr "Enregistrer"
+
+msgid "Save As..."
+msgstr "Enregistrer sous..."
+
+msgid "Close Tab"
+msgstr "Fermer l'onglet"
+
+msgid "Quit"
+msgstr "Quitter"
+
+msgid "Edit"
+msgstr "Édition"
+
+msgid "Undo"
+msgstr "Annuler"
+
+msgid "Redo"
+msgstr "Rétablir"
+
+msgid "Cut"
+msgstr "Couper"
+
+msgid "Copy"
+msgstr "Copier"
+
+msgid "Paste"
+msgstr "Coller"
+
+msgid "Select All"
+msgstr "Tout sélectionner"
+
+msgid "Duplicate Line"
+msgstr "Dupliquer la ligne"
+
+msgid "Find..."
+msgstr "Rechercher..."
+
+msgid "View"
+msgstr "Affichage"
+
+msgid "Line Numbers"
+msgstr "Numéros de ligne"
+
+msgid "Zoom In"
+msgstr "Zoom avant"
+
+msgid "Zoom Out"
+msgstr "Zoom arrière"
+
+msgid "Actual Size"
+msgstr "Taille réelle"
+
+msgid "Theme: System"
+msgstr "Thème : Système"
+
+msgid "Theme: Light"
+msgstr "Thème : Clair"
+
+msgid "Theme: Dark"
+msgstr "Thème : Sombre"
+
+msgid "Theme: Live Monet"
+msgstr "Thème : Monet dynamique"
+
+msgid "All Files"
+msgstr "Tous les fichiers"
+
+msgid "Source & Text Files"
+msgstr "Fichiers source et texte"
+
+msgid "Save File"
+msgstr "Enregistrer le fichier"
+
+msgid "Open Files"
+msgstr "Ouvrir des fichiers"
+
+msgid "Open File"
+msgstr "Ouvrir un fichier"
+

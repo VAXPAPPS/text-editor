@@ -1,0 +1,148 @@
+# VAXP Text Editor — Dutch Translation (nl_NL)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Text Editor"
+msgstr "Teksteditor"
+
+msgid "Opened"
+msgstr "Geopend"
+
+msgid "Open failed"
+msgstr "Openen mislukt"
+
+msgid "Saved"
+msgstr "Opgeslagen"
+
+msgid "Save failed"
+msgstr "Opslaan mislukt"
+
+msgid "Find:"
+msgstr "Zoeken:"
+
+msgid "Type to search..."
+msgstr "Typ om te zoeken..."
+
+msgid "No matches"
+msgstr "Geen resultaten"
+
+msgid "Prev"
+msgstr "Vorige"
+
+msgid "Next"
+msgstr "Volgende"
+
+msgid "Done"
+msgstr "Gereed"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Regel {line}, Kol {col}"
+
+msgid "({count} selected)"
+msgstr "({count} geselecteerd)"
+
+msgid "Tabs: {count}"
+msgstr "Tabs: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Spaties: {count}"
+
+msgid "Plain Text"
+msgstr "Platte tekst"
+
+msgid "File"
+msgstr "Bestand"
+
+msgid "New Tab"
+msgstr "Nieuw tabblad"
+
+msgid "Open File..."
+msgstr "Bestand openen..."
+
+msgid "Save"
+msgstr "Opslaan"
+
+msgid "Save As..."
+msgstr "Opslaan als..."
+
+msgid "Close Tab"
+msgstr "Tabblad sluiten"
+
+msgid "Quit"
+msgstr "Afsluiten"
+
+msgid "Edit"
+msgstr "Bewerken"
+
+msgid "Undo"
+msgstr "Ongedaan maken"
+
+msgid "Redo"
+msgstr "Opnieuw"
+
+msgid "Cut"
+msgstr "Knippen"
+
+msgid "Copy"
+msgstr "Kopiëren"
+
+msgid "Paste"
+msgstr "Plakken"
+
+msgid "Select All"
+msgstr "Alles selecteren"
+
+msgid "Duplicate Line"
+msgstr "Regel dupliceren"
+
+msgid "Find..."
+msgstr "Zoeken..."
+
+msgid "View"
+msgstr "Beeld"
+
+msgid "Line Numbers"
+msgstr "Regelnummers"
+
+msgid "Zoom In"
+msgstr "Inzoomen"
+
+msgid "Zoom Out"
+msgstr "Uitzoomen"
+
+msgid "Actual Size"
+msgstr "Ware grootte"
+
+msgid "Theme: System"
+msgstr "Thema: Systeem"
+
+msgid "Theme: Light"
+msgstr "Thema: Licht"
+
+msgid "Theme: Dark"
+msgstr "Thema: Donker"
+
+msgid "Theme: Live Monet"
+msgstr "Thema: Live Monet"
+
+msgid "All Files"
+msgstr "Alle bestanden"
+
+msgid "Source & Text Files"
+msgstr "Broncode- en tekstbestanden"
+
+msgid "Save File"
+msgstr "Bestand opslaan"
+
+msgid "Open Files"
+msgstr "Bestanden openen"
+
+msgid "Open File"
+msgstr "Bestand openen"
+

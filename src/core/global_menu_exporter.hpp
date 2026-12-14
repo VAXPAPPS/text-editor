@@ -6,6 +6,7 @@
 #include <atomic>
 #include <cstdint>
 #include <mutex>
+#include <string>
 #include <thread>
 #include <vector>
 
@@ -49,6 +50,7 @@ struct GlobalMenuState {
     bool has_selection     = false;
     bool show_line_numbers = true;
     int  theme_mode        = 0; // 0: System, 1: Light, 2: Dark, 3: Live
+    std::string locale_tag;
 
     [[nodiscard]] bool operator==(const GlobalMenuState& o) const noexcept = default;
 };

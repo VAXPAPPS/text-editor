@@ -1,0 +1,148 @@
+# VAXP Text Editor — Turkish Translation (tr_TR)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Text Editor"
+msgstr "Metin Düzenleyici"
+
+msgid "Opened"
+msgstr "Açıldı"
+
+msgid "Open failed"
+msgstr "Açılamadı"
+
+msgid "Saved"
+msgstr "Kaydedildi"
+
+msgid "Save failed"
+msgstr "Kaydedilemedi"
+
+msgid "Find:"
+msgstr "Bul:"
+
+msgid "Type to search..."
+msgstr "Aramak için yazın..."
+
+msgid "No matches"
+msgstr "Eşleşme yok"
+
+msgid "Prev"
+msgstr "Önceki"
+
+msgid "Next"
+msgstr "Sonraki"
+
+msgid "Done"
+msgstr "Bitti"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Satır {line}, Sütun {col}"
+
+msgid "({count} selected)"
+msgstr "({count} seçili)"
+
+msgid "Tabs: {count}"
+msgstr "Sekme: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Boşluk: {count}"
+
+msgid "Plain Text"
+msgstr "Düz Metin"
+
+msgid "File"
+msgstr "Dosya"
+
+msgid "New Tab"
+msgstr "Yeni Sekme"
+
+msgid "Open File..."
+msgstr "Dosya Aç..."
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Save As..."
+msgstr "Farklı Kaydet..."
+
+msgid "Close Tab"
+msgstr "Sekmeyi Kapat"
+
+msgid "Quit"
+msgstr "Çıkış"
+
+msgid "Edit"
+msgstr "Düzen"
+
+msgid "Undo"
+msgstr "Geri Al"
+
+msgid "Redo"
+msgstr "Yinele"
+
+msgid "Cut"
+msgstr "Kes"
+
+msgid "Copy"
+msgstr "Kopyala"
+
+msgid "Paste"
+msgstr "Yapıştır"
+
+msgid "Select All"
+msgstr "Tümünü Seç"
+
+msgid "Duplicate Line"
+msgstr "Satırı Çoğalt"
+
+msgid "Find..."
+msgstr "Bul..."
+
+msgid "View"
+msgstr "Görünüm"
+
+msgid "Line Numbers"
+msgstr "Satır Numaraları"
+
+msgid "Zoom In"
+msgstr "Yakınlaştır"
+
+msgid "Zoom Out"
+msgstr "Uzaklaştır"
+
+msgid "Actual Size"
+msgstr "Gerçek Boyut"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Açık"
+
+msgid "Theme: Dark"
+msgstr "Tema: Koyu"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Canlı Monet"
+
+msgid "All Files"
+msgstr "Tüm Dosyalar"
+
+msgid "Source & Text Files"
+msgstr "Kaynak ve Metin Dosyaları"
+
+msgid "Save File"
+msgstr "Dosyayı Kaydet"
+
+msgid "Open Files"
+msgstr "Dosyaları Aç"
+
+msgid "Open File"
+msgstr "Dosya Aç"
+

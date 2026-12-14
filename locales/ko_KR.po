@@ -1,0 +1,148 @@
+# VAXP Text Editor — Korean Translation (ko_KR)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Text Editor"
+msgstr "텍스트 편집기"
+
+msgid "Opened"
+msgstr "열림"
+
+msgid "Open failed"
+msgstr "열기 실패"
+
+msgid "Saved"
+msgstr "저장됨"
+
+msgid "Save failed"
+msgstr "저장 실패"
+
+msgid "Find:"
+msgstr "찾기:"
+
+msgid "Type to search..."
+msgstr "검색어를 입력하세요..."
+
+msgid "No matches"
+msgstr "일치 항목 없음"
+
+msgid "Prev"
+msgstr "이전"
+
+msgid "Next"
+msgstr "다음"
+
+msgid "Done"
+msgstr "완료"
+
+msgid "Ln {line}, Col {col}"
+msgstr "줄 {line}, 열 {col}"
+
+msgid "({count} selected)"
+msgstr "({count}자 선택됨)"
+
+msgid "Tabs: {count}"
+msgstr "탭: {count}"
+
+msgid "Spaces: {count}"
+msgstr "공백: {count}"
+
+msgid "Plain Text"
+msgstr "일반 텍스트"
+
+msgid "File"
+msgstr "파일"
+
+msgid "New Tab"
+msgstr "새 탭"
+
+msgid "Open File..."
+msgstr "파일 열기..."
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Save As..."
+msgstr "다른 이름으로 저장..."
+
+msgid "Close Tab"
+msgstr "탭 닫기"
+
+msgid "Quit"
+msgstr "종료"
+
+msgid "Edit"
+msgstr "편집"
+
+msgid "Undo"
+msgstr "실행 취소"
+
+msgid "Redo"
+msgstr "다시 실행"
+
+msgid "Cut"
+msgstr "잘라내기"
+
+msgid "Copy"
+msgstr "복사"
+
+msgid "Paste"
+msgstr "붙여넣기"
+
+msgid "Select All"
+msgstr "모두 선택"
+
+msgid "Duplicate Line"
+msgstr "줄 복제"
+
+msgid "Find..."
+msgstr "찾기..."
+
+msgid "View"
+msgstr "보기"
+
+msgid "Line Numbers"
+msgstr "줄 번호"
+
+msgid "Zoom In"
+msgstr "확대"
+
+msgid "Zoom Out"
+msgstr "축소"
+
+msgid "Actual Size"
+msgstr "실제 크기"
+
+msgid "Theme: System"
+msgstr "테마: 시스템"
+
+msgid "Theme: Light"
+msgstr "테마: 라이트"
+
+msgid "Theme: Dark"
+msgstr "테마: 다크"
+
+msgid "Theme: Live Monet"
+msgstr "테마: 라이브 Monet"
+
+msgid "All Files"
+msgstr "모든 파일"
+
+msgid "Source & Text Files"
+msgstr "소스 및 텍스트 파일"
+
+msgid "Save File"
+msgstr "파일 저장"
+
+msgid "Open Files"
+msgstr "파일 열기"
+
+msgid "Open File"
+msgstr "파일 열기"
+

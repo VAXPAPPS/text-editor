@@ -1,0 +1,148 @@
+# VAXP Text Editor — Latvian Translation (lv_LV)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: lv_LV\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+
+msgid "Text Editor"
+msgstr "Teksta redaktors"
+
+msgid "Opened"
+msgstr "Atvērts"
+
+msgid "Open failed"
+msgstr "Atvēršana neizdevās"
+
+msgid "Saved"
+msgstr "Saglabāts"
+
+msgid "Save failed"
+msgstr "Saglabāšana neizdevās"
+
+msgid "Find:"
+msgstr "Meklēt:"
+
+msgid "Type to search..."
+msgstr "Rakstiet, lai meklētu..."
+
+msgid "No matches"
+msgstr "Nav sakritību"
+
+msgid "Prev"
+msgstr "Iepriekšējais"
+
+msgid "Next"
+msgstr "Nākamais"
+
+msgid "Done"
+msgstr "Gatavs"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Rinda {line}, Kol. {col}"
+
+msgid "({count} selected)"
+msgstr "({count} atlasīts)"
+
+msgid "Tabs: {count}"
+msgstr "Tabulācija: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Atstarpes: {count}"
+
+msgid "Plain Text"
+msgstr "Vienkāršs teksts"
+
+msgid "File"
+msgstr "Fails"
+
+msgid "New Tab"
+msgstr "Jauna cilne"
+
+msgid "Open File..."
+msgstr "Atvērt failu..."
+
+msgid "Save"
+msgstr "Saglabāt"
+
+msgid "Save As..."
+msgstr "Saglabāt kā..."
+
+msgid "Close Tab"
+msgstr "Aizvērt cilni"
+
+msgid "Quit"
+msgstr "Iziet"
+
+msgid "Edit"
+msgstr "Rediģēt"
+
+msgid "Undo"
+msgstr "Atsaukt"
+
+msgid "Redo"
+msgstr "Atcelt atsaukšanu"
+
+msgid "Cut"
+msgstr "Izgriezt"
+
+msgid "Copy"
+msgstr "Kopēt"
+
+msgid "Paste"
+msgstr "Ielīmēt"
+
+msgid "Select All"
+msgstr "Atlasīt visu"
+
+msgid "Duplicate Line"
+msgstr "Dublēt rindu"
+
+msgid "Find..."
+msgstr "Meklēt..."
+
+msgid "View"
+msgstr "Skats"
+
+msgid "Line Numbers"
+msgstr "Rindu numuri"
+
+msgid "Zoom In"
+msgstr "Tuvināt"
+
+msgid "Zoom Out"
+msgstr "Tālināt"
+
+msgid "Actual Size"
+msgstr "Faktiskais izmērs"
+
+msgid "Theme: System"
+msgstr "Motīvs: Sistēma"
+
+msgid "Theme: Light"
+msgstr "Motīvs: Gaišs"
+
+msgid "Theme: Dark"
+msgstr "Motīvs: Tumšs"
+
+msgid "Theme: Live Monet"
+msgstr "Motīvs: Dzīvais Monet"
+
+msgid "All Files"
+msgstr "Visi faili"
+
+msgid "Source & Text Files"
+msgstr "Pirmkoda un teksta faili"
+
+msgid "Save File"
+msgstr "Saglabāt failu"
+
+msgid "Open Files"
+msgstr "Atvērt failus"
+
+msgid "Open File"
+msgstr "Atvērt failu"
+

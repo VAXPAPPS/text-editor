@@ -1,0 +1,148 @@
+# VAXP Text Editor — Azerbaijani Translation (az_AZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: az_AZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Text Editor"
+msgstr "Mətn Redaktoru"
+
+msgid "Opened"
+msgstr "Açıldı"
+
+msgid "Open failed"
+msgstr "Açmaq alınmadı"
+
+msgid "Saved"
+msgstr "Yadda saxlanıldı"
+
+msgid "Save failed"
+msgstr "Yadda saxlamaq alınmadı"
+
+msgid "Find:"
+msgstr "Tap:"
+
+msgid "Type to search..."
+msgstr "Axtarmaq üçün yazın..."
+
+msgid "No matches"
+msgstr "Uyğunluq yoxdur"
+
+msgid "Prev"
+msgstr "Əvvəlki"
+
+msgid "Next"
+msgstr "Növbəti"
+
+msgid "Done"
+msgstr "Hazır"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Sətir {line}, Sütun {col}"
+
+msgid "({count} selected)"
+msgstr "({count} seçilib)"
+
+msgid "Tabs: {count}"
+msgstr "Tab: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Boşluq: {count}"
+
+msgid "Plain Text"
+msgstr "Adi mətn"
+
+msgid "File"
+msgstr "Fayl"
+
+msgid "New Tab"
+msgstr "Yeni vərəq"
+
+msgid "Open File..."
+msgstr "Fayl aç..."
+
+msgid "Save"
+msgstr "Yadda saxla"
+
+msgid "Save As..."
+msgstr "Fərqli saxla..."
+
+msgid "Close Tab"
+msgstr "Vərəqi bağla"
+
+msgid "Quit"
+msgstr "Çıxış"
+
+msgid "Edit"
+msgstr "Redaktə"
+
+msgid "Undo"
+msgstr "Geri al"
+
+msgid "Redo"
+msgstr "Təkrar et"
+
+msgid "Cut"
+msgstr "Kəs"
+
+msgid "Copy"
+msgstr "Köçür"
+
+msgid "Paste"
+msgstr "Yapışdır"
+
+msgid "Select All"
+msgstr "Hamısını seç"
+
+msgid "Duplicate Line"
+msgstr "Sətri dublikat et"
+
+msgid "Find..."
+msgstr "Tap..."
+
+msgid "View"
+msgstr "Görünüş"
+
+msgid "Line Numbers"
+msgstr "Sətir nömrələri"
+
+msgid "Zoom In"
+msgstr "Yaxınlaşdır"
+
+msgid "Zoom Out"
+msgstr "Uzaqlaşdır"
+
+msgid "Actual Size"
+msgstr "Faktiki ölçü"
+
+msgid "Theme: System"
+msgstr "Mövzu: Sistem"
+
+msgid "Theme: Light"
+msgstr "Mövzu: Açıq"
+
+msgid "Theme: Dark"
+msgstr "Mövzu: Tünd"
+
+msgid "Theme: Live Monet"
+msgstr "Mövzu: Canlı Monet"
+
+msgid "All Files"
+msgstr "Bütün fayllar"
+
+msgid "Source & Text Files"
+msgstr "Mənbə və mətn faylları"
+
+msgid "Save File"
+msgstr "Faylı saxla"
+
+msgid "Open Files"
+msgstr "Faylları aç"
+
+msgid "Open File"
+msgstr "Faylı aç"
+

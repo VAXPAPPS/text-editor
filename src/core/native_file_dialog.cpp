@@ -3,6 +3,7 @@
 ///        (libdbus-1) with automatic zenity / kdialog fallback.
 
 #include "core/native_file_dialog.hpp"
+#include "core/i18n.hpp"
 
 #include <atomic>
 #include <cstdio>
@@ -126,8 +127,10 @@ void appendTextFilters(DBusMessageIter* dict) {
     dbus_message_iter_open_container(&entry, DBUS_TYPE_VARIANT, "a(sa(us))", &var);
     dbus_message_iter_open_container(&var, DBUS_TYPE_ARRAY, "(sa(us))", &arr);
 
-    appendFilterSpec(&arr, "All Files", {"*"});
-    appendFilterSpec(&arr, "Source & Text Files", {
+    const std::string all_files_label = i18n::tr("All Files");
+    const std::string src_files_label = i18n::tr("Source & Text Files");
+    appendFilterSpec(&arr, all_files_label.c_str(), {"*"});
+    appendFilterSpec(&arr, src_files_label.c_str(), {
         "*.cpp", "*.hpp", "*.cc", "*.cxx", "*.c", "*.h",
         "*.py", "*.js", "*.ts", "*.jsx", "*.tsx", "*.json",
         "*.rs", "*.sh", "*.md", "*.txt", "*.build", "*.toml", "*.yaml", "*.yml"
@@ -248,7 +251,10 @@ bool tryXdgPortalDialog(bool is_save, bool allow_multiple,
     }
 
     const char* parent_window = "";
-    const char* title = is_save ? "Save File" : (allow_multiple ? "Open Files" : "Open File");
+    const std::string title_str = is_save
+        ? i18n::tr("Save File")
+        : (allow_multiple ? i18n::tr("Open Files") : i18n::tr("Open File"));
+    const char* title = title_str.c_str();
 
     DBusMessageIter args, opts;
     dbus_message_iter_init_append(msg, &args);
@@ -322,8 +328,9 @@ std::vector<std::string> runCommandLines(const std::string& cmd) {
 
 std::vector<std::string> runOpenFallback(bool allow_multiple) {
     if (std::system("command -v zenity >/dev/null 2>&1") == 0) {
-        std::string cmd = "zenity --file-selection --title=";
-        cmd += allow_multiple ? "'Open Files' --multiple --separator='\n'" : "'Open File'";
+        std::string title = shellSingleQuote(allow_multiple ? i18n::tr("Open Files") : i18n::tr("Open File"));
+        std::string cmd = "zenity --file-selection --title=" + title;
+        if (allow_multiple) cmd += " --multiple --separator='\n'";
         cmd += " 2>/dev/null";
         return runCommandLines(cmd);
     }
@@ -342,7 +349,8 @@ std::string runSaveFallback(const std::string& default_name, const std::string& 
         hint = (std::filesystem::path(initial_dir) / (default_name.empty() ? "untitled.txt" : default_name)).string();
     }
     if (std::system("command -v zenity >/dev/null 2>&1") == 0) {
-        std::string cmd = "zenity --file-selection --save --confirm-overwrite --title='Save File'";
+        std::string cmd = "zenity --file-selection --save --confirm-overwrite --title=" +
+                          shellSingleQuote(i18n::tr("Save File"));
         if (!hint.empty()) cmd += " --filename=" + shellSingleQuote(hint);
         cmd += " 2>/dev/null";
         auto res = runCommandLines(cmd);

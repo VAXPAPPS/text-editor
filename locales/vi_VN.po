@@ -1,0 +1,148 @@
+# VAXP Text Editor — Vietnamese Translation (vi_VN)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: vi_VN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Text Editor"
+msgstr "Trình soạn thảo văn bản"
+
+msgid "Opened"
+msgstr "Đã mở"
+
+msgid "Open failed"
+msgstr "Mở thất bại"
+
+msgid "Saved"
+msgstr "Đã lưu"
+
+msgid "Save failed"
+msgstr "Lưu thất bại"
+
+msgid "Find:"
+msgstr "Tìm:"
+
+msgid "Type to search..."
+msgstr "Nhập để tìm kiếm..."
+
+msgid "No matches"
+msgstr "Không có kết quả"
+
+msgid "Prev"
+msgstr "Trước"
+
+msgid "Next"
+msgstr "Tiếp"
+
+msgid "Done"
+msgstr "Xong"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Dòng {line}, Cột {col}"
+
+msgid "({count} selected)"
+msgstr "({count} đã chọn)"
+
+msgid "Tabs: {count}"
+msgstr "Tab: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Dấu cách: {count}"
+
+msgid "Plain Text"
+msgstr "Văn bản thuần"
+
+msgid "File"
+msgstr "Tệp"
+
+msgid "New Tab"
+msgstr "Thẻ mới"
+
+msgid "Open File..."
+msgstr "Mở tệp..."
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Save As..."
+msgstr "Lưu thành..."
+
+msgid "Close Tab"
+msgstr "Đóng thẻ"
+
+msgid "Quit"
+msgstr "Thoát"
+
+msgid "Edit"
+msgstr "Chỉnh sửa"
+
+msgid "Undo"
+msgstr "Hoàn tác"
+
+msgid "Redo"
+msgstr "Làm lại"
+
+msgid "Cut"
+msgstr "Cắt"
+
+msgid "Copy"
+msgstr "Sao chép"
+
+msgid "Paste"
+msgstr "Dán"
+
+msgid "Select All"
+msgstr "Chọn tất cả"
+
+msgid "Duplicate Line"
+msgstr "Nhân đôi dòng"
+
+msgid "Find..."
+msgstr "Tìm..."
+
+msgid "View"
+msgstr "Hiển thị"
+
+msgid "Line Numbers"
+msgstr "Số dòng"
+
+msgid "Zoom In"
+msgstr "Phóng to"
+
+msgid "Zoom Out"
+msgstr "Thu nhỏ"
+
+msgid "Actual Size"
+msgstr "Kích thước thật"
+
+msgid "Theme: System"
+msgstr "Giao diện: Hệ thống"
+
+msgid "Theme: Light"
+msgstr "Giao diện: Sáng"
+
+msgid "Theme: Dark"
+msgstr "Giao diện: Tối"
+
+msgid "Theme: Live Monet"
+msgstr "Giao diện: Monet động"
+
+msgid "All Files"
+msgstr "Tất cả tệp"
+
+msgid "Source & Text Files"
+msgstr "Tệp mã nguồn & văn bản"
+
+msgid "Save File"
+msgstr "Lưu tệp"
+
+msgid "Open Files"
+msgstr "Mở nhiều tệp"
+
+msgid "Open File"
+msgstr "Mở tệp"
+

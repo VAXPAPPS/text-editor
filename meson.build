@@ -56,3 +56,7 @@ install_data('text-editor.desktop',
   install_dir: get_option('datadir') / 'applications'
 )
 
+install_subdir('locales',
+  install_dir: get_option('datadir') / 'text-editor',
+)
+

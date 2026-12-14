@@ -1,0 +1,148 @@
+# VAXP Text Editor — Hungarian Translation (hu_HU)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Text Editor"
+msgstr "Szövegszerkesztő"
+
+msgid "Opened"
+msgstr "Megnyitva"
+
+msgid "Open failed"
+msgstr "Megnyitás sikertelen"
+
+msgid "Saved"
+msgstr "Mentve"
+
+msgid "Save failed"
+msgstr "Mentés sikertelen"
+
+msgid "Find:"
+msgstr "Keresés:"
+
+msgid "Type to search..."
+msgstr "Gépeljen a kereséshez..."
+
+msgid "No matches"
+msgstr "Nincs találat"
+
+msgid "Prev"
+msgstr "Előző"
+
+msgid "Next"
+msgstr "Következő"
+
+msgid "Done"
+msgstr "Kész"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Sor: {line}, Oszlop: {col}"
+
+msgid "({count} selected)"
+msgstr "({count} kijelölve)"
+
+msgid "Tabs: {count}"
+msgstr "Tabulátor: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Szóköz: {count}"
+
+msgid "Plain Text"
+msgstr "Egyszerű szöveg"
+
+msgid "File"
+msgstr "Fájl"
+
+msgid "New Tab"
+msgstr "Új lap"
+
+msgid "Open File..."
+msgstr "Fájl megnyitása..."
+
+msgid "Save"
+msgstr "Mentés"
+
+msgid "Save As..."
+msgstr "Mentés másként..."
+
+msgid "Close Tab"
+msgstr "Lap bezárása"
+
+msgid "Quit"
+msgstr "Kilépés"
+
+msgid "Edit"
+msgstr "Szerkesztés"
+
+msgid "Undo"
+msgstr "Visszavonás"
+
+msgid "Redo"
+msgstr "Ismétlés"
+
+msgid "Cut"
+msgstr "Kivágás"
+
+msgid "Copy"
+msgstr "Másolás"
+
+msgid "Paste"
+msgstr "Beillesztés"
+
+msgid "Select All"
+msgstr "Összes kijelölése"
+
+msgid "Duplicate Line"
+msgstr "Sor megkettőzése"
+
+msgid "Find..."
+msgstr "Keresés..."
+
+msgid "View"
+msgstr "Nézet"
+
+msgid "Line Numbers"
+msgstr "Sorszámok"
+
+msgid "Zoom In"
+msgstr "Nagyítás"
+
+msgid "Zoom Out"
+msgstr "Kicsinyítés"
+
+msgid "Actual Size"
+msgstr "Tényleges méret"
+
+msgid "Theme: System"
+msgstr "Téma: Rendszer"
+
+msgid "Theme: Light"
+msgstr "Téma: Világos"
+
+msgid "Theme: Dark"
+msgstr "Téma: Sötét"
+
+msgid "Theme: Live Monet"
+msgstr "Téma: Élő Monet"
+
+msgid "All Files"
+msgstr "Minden fájl"
+
+msgid "Source & Text Files"
+msgstr "Forrás- és szövegfájlok"
+
+msgid "Save File"
+msgstr "Fájl mentése"
+
+msgid "Open Files"
+msgstr "Fájlok megnyitása"
+
+msgid "Open File"
+msgstr "Fájl megnyitása"
+

@@ -1,0 +1,148 @@
+# VAXP Text Editor — Traditional Chinese Translation (zh_TW)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Text Editor"
+msgstr "文字編輯器"
+
+msgid "Opened"
+msgstr "已開啟"
+
+msgid "Open failed"
+msgstr "開啟失敗"
+
+msgid "Saved"
+msgstr "已儲存"
+
+msgid "Save failed"
+msgstr "儲存失敗"
+
+msgid "Find:"
+msgstr "尋找:"
+
+msgid "Type to search..."
+msgstr "輸入以搜尋..."
+
+msgid "No matches"
+msgstr "沒有符合項目"
+
+msgid "Prev"
+msgstr "上一個"
+
+msgid "Next"
+msgstr "下一個"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "Ln {line}, Col {col}"
+msgstr "行 {line}, 欄 {col}"
+
+msgid "({count} selected)"
+msgstr "(已選取 {count} 個)"
+
+msgid "Tabs: {count}"
+msgstr "定位字元: {count}"
+
+msgid "Spaces: {count}"
+msgstr "空格: {count}"
+
+msgid "Plain Text"
+msgstr "純文字"
+
+msgid "File"
+msgstr "檔案"
+
+msgid "New Tab"
+msgstr "新增分頁"
+
+msgid "Open File..."
+msgstr "開啟檔案..."
+
+msgid "Save"
+msgstr "儲存"
+
+msgid "Save As..."
+msgstr "另存新檔..."
+
+msgid "Close Tab"
+msgstr "關閉分頁"
+
+msgid "Quit"
+msgstr "結束"
+
+msgid "Edit"
+msgstr "編輯"
+
+msgid "Undo"
+msgstr "復原"
+
+msgid "Redo"
+msgstr "重做"
+
+msgid "Cut"
+msgstr "剪下"
+
+msgid "Copy"
+msgstr "複製"
+
+msgid "Paste"
+msgstr "貼上"
+
+msgid "Select All"
+msgstr "全選"
+
+msgid "Duplicate Line"
+msgstr "複製目前行"
+
+msgid "Find..."
+msgstr "尋找..."
+
+msgid "View"
+msgstr "檢視"
+
+msgid "Line Numbers"
+msgstr "行號"
+
+msgid "Zoom In"
+msgstr "放大"
+
+msgid "Zoom Out"
+msgstr "縮小"
+
+msgid "Actual Size"
+msgstr "實際大小"
+
+msgid "Theme: System"
+msgstr "主題: 系統"
+
+msgid "Theme: Light"
+msgstr "主題: 淺色"
+
+msgid "Theme: Dark"
+msgstr "主題: 深色"
+
+msgid "Theme: Live Monet"
+msgstr "主題: 動態 Monet"
+
+msgid "All Files"
+msgstr "所有檔案"
+
+msgid "Source & Text Files"
+msgstr "原始碼與文字檔案"
+
+msgid "Save File"
+msgstr "儲存檔案"
+
+msgid "Open Files"
+msgstr "開啟多個檔案"
+
+msgid "Open File"
+msgstr "開啟檔案"
+

@@ -1,0 +1,148 @@
+# VAXP Text Editor — Estonian Translation (et_EE)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: et_EE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Text Editor"
+msgstr "Tekstiredaktor"
+
+msgid "Opened"
+msgstr "Avatud"
+
+msgid "Open failed"
+msgstr "Avamine ebaõnnestus"
+
+msgid "Saved"
+msgstr "Salvestatud"
+
+msgid "Save failed"
+msgstr "Salvestamine ebaõnnestus"
+
+msgid "Find:"
+msgstr "Otsi:"
+
+msgid "Type to search..."
+msgstr "Sisesta otsimiseks..."
+
+msgid "No matches"
+msgstr "Vasteid pole"
+
+msgid "Prev"
+msgstr "Eelmine"
+
+msgid "Next"
+msgstr "Järgmine"
+
+msgid "Done"
+msgstr "Valmis"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Rida {line}, veerg {col}"
+
+msgid "({count} selected)"
+msgstr "({count} valitud)"
+
+msgid "Tabs: {count}"
+msgstr "Tabeldus: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Tühikud: {count}"
+
+msgid "Plain Text"
+msgstr "Lihttekst"
+
+msgid "File"
+msgstr "Fail"
+
+msgid "New Tab"
+msgstr "Uus kaart"
+
+msgid "Open File..."
+msgstr "Ava fail..."
+
+msgid "Save"
+msgstr "Salvesta"
+
+msgid "Save As..."
+msgstr "Salvesta nimega..."
+
+msgid "Close Tab"
+msgstr "Sulge kaart"
+
+msgid "Quit"
+msgstr "Välju"
+
+msgid "Edit"
+msgstr "Redigeeri"
+
+msgid "Undo"
+msgstr "Võta tagasi"
+
+msgid "Redo"
+msgstr "Tee uuesti"
+
+msgid "Cut"
+msgstr "Lõika"
+
+msgid "Copy"
+msgstr "Kopeeri"
+
+msgid "Paste"
+msgstr "Aseta"
+
+msgid "Select All"
+msgstr "Vali kõik"
+
+msgid "Duplicate Line"
+msgstr "Dubleeri rida"
+
+msgid "Find..."
+msgstr "Otsi..."
+
+msgid "View"
+msgstr "Vaade"
+
+msgid "Line Numbers"
+msgstr "Reanumbrid"
+
+msgid "Zoom In"
+msgstr "Suurenda"
+
+msgid "Zoom Out"
+msgstr "Vähenda"
+
+msgid "Actual Size"
+msgstr "Tegelik suurus"
+
+msgid "Theme: System"
+msgstr "Teema: Süsteem"
+
+msgid "Theme: Light"
+msgstr "Teema: Hele"
+
+msgid "Theme: Dark"
+msgstr "Teema: Tume"
+
+msgid "Theme: Live Monet"
+msgstr "Teema: Reaalajas Monet"
+
+msgid "All Files"
+msgstr "Kõik failid"
+
+msgid "Source & Text Files"
+msgstr "Lähtekoodi- ja tekstifailid"
+
+msgid "Save File"
+msgstr "Salvesta fail"
+
+msgid "Open Files"
+msgstr "Ava failid"
+
+msgid "Open File"
+msgstr "Ava fail"
+

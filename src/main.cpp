@@ -1,6 +1,7 @@
 /// @file main.cpp
 /// @brief VAXP Text Editor — ENKI C++20 Sovereign Application Entrypoint.
 
+#include "core/i18n.hpp"
 #include "enki/app/app.hpp"
 #include "enki/rendering/color.hpp"
 #include "ui/editor_app.hpp"
@@ -16,8 +17,10 @@ int main(int argc, char** argv) {
         }
     }
 
+    vtext::i18n::initialize();
+
     enki::AppConfig config;
-    config.title       = "Text Editor";
+    config.title       = vtext::i18n::tr("Text Editor");
     config.width       = 980;
     config.height      = 660;
     config.resizable   = true;

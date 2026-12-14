@@ -1,0 +1,148 @@
+# VAXP Text Editor — Filipino Translation (fil_PH)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: fil_PH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Text Editor"
+msgstr "Editor ng Teksto"
+
+msgid "Opened"
+msgstr "Nabuksan"
+
+msgid "Open failed"
+msgstr "Nabigong buksan"
+
+msgid "Saved"
+msgstr "Na-save"
+
+msgid "Save failed"
+msgstr "Nabigong i-save"
+
+msgid "Find:"
+msgstr "Hanapin:"
+
+msgid "Type to search..."
+msgstr "Mag-type upang maghanap..."
+
+msgid "No matches"
+msgstr "Walang tugma"
+
+msgid "Prev"
+msgstr "Nakaraan"
+
+msgid "Next"
+msgstr "Susunod"
+
+msgid "Done"
+msgstr "Tapos na"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Linya {line}, Kol {col}"
+
+msgid "({count} selected)"
+msgstr "({count} napili)"
+
+msgid "Tabs: {count}"
+msgstr "Mga Tab: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Mga Espasyo: {count}"
+
+msgid "Plain Text"
+msgstr "Simpleng Teksto"
+
+msgid "File"
+msgstr "File"
+
+msgid "New Tab"
+msgstr "Bagong Tab"
+
+msgid "Open File..."
+msgstr "Magbukas ng File..."
+
+msgid "Save"
+msgstr "I-save"
+
+msgid "Save As..."
+msgstr "I-save Bilang..."
+
+msgid "Close Tab"
+msgstr "Isara ang Tab"
+
+msgid "Quit"
+msgstr "Isara"
+
+msgid "Edit"
+msgstr "I-edit"
+
+msgid "Undo"
+msgstr "I-undo"
+
+msgid "Redo"
+msgstr "I-redo"
+
+msgid "Cut"
+msgstr "I-cut"
+
+msgid "Copy"
+msgstr "Kopyahin"
+
+msgid "Paste"
+msgstr "I-paste"
+
+msgid "Select All"
+msgstr "Piliin Lahat"
+
+msgid "Duplicate Line"
+msgstr "I-duplicate ang Linya"
+
+msgid "Find..."
+msgstr "Hanapin..."
+
+msgid "View"
+msgstr "Tingnan"
+
+msgid "Line Numbers"
+msgstr "Mga Numero ng Linya"
+
+msgid "Zoom In"
+msgstr "Palakihin"
+
+msgid "Zoom Out"
+msgstr "Paliitin"
+
+msgid "Actual Size"
+msgstr "Tunay na Laki"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Maliwanag"
+
+msgid "Theme: Dark"
+msgstr "Tema: Madilim"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Live Monet"
+
+msgid "All Files"
+msgstr "Lahat ng File"
+
+msgid "Source & Text Files"
+msgstr "Mga File ng Code at Teksto"
+
+msgid "Save File"
+msgstr "I-save ang File"
+
+msgid "Open Files"
+msgstr "Magbukas ng mga File"
+
+msgid "Open File"
+msgstr "Magbukas ng File"
+

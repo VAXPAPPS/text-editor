@@ -1,0 +1,148 @@
+# VAXP Text Editor — Bengali Translation (bn_BD)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: bn_BD\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Text Editor"
+msgstr "টেক্সট এডিটর"
+
+msgid "Opened"
+msgstr "খোলা হয়েছে"
+
+msgid "Open failed"
+msgstr "খুলতে ব্যর্থ"
+
+msgid "Saved"
+msgstr "সংরক্ষিত"
+
+msgid "Save failed"
+msgstr "সংরক্ষণ ব্যর্থ"
+
+msgid "Find:"
+msgstr "খুঁজুন:"
+
+msgid "Type to search..."
+msgstr "খুঁজতে টাইপ করুন..."
+
+msgid "No matches"
+msgstr "কোনো মিল নেই"
+
+msgid "Prev"
+msgstr "পূর্ববর্তী"
+
+msgid "Next"
+msgstr "পরবর্তী"
+
+msgid "Done"
+msgstr "সম্পন্ন"
+
+msgid "Ln {line}, Col {col}"
+msgstr "সারি {line}, কলাম {col}"
+
+msgid "({count} selected)"
+msgstr "({count}টি নির্বাচিত)"
+
+msgid "Tabs: {count}"
+msgstr "ট্যাব: {count}"
+
+msgid "Spaces: {count}"
+msgstr "স্পেস: {count}"
+
+msgid "Plain Text"
+msgstr "সাধারণ টেক্সট"
+
+msgid "File"
+msgstr "ফাইল"
+
+msgid "New Tab"
+msgstr "নতুন ট্যাব"
+
+msgid "Open File..."
+msgstr "ফাইল খুলুন..."
+
+msgid "Save"
+msgstr "সংরক্ষণ করুন"
+
+msgid "Save As..."
+msgstr "নতুন নামে সংরক্ষণ..."
+
+msgid "Close Tab"
+msgstr "ট্যাব বন্ধ করুন"
+
+msgid "Quit"
+msgstr "প্রস্থান"
+
+msgid "Edit"
+msgstr "সম্পাদনা"
+
+msgid "Undo"
+msgstr "পূর্বাবস্থায় ফিরুন"
+
+msgid "Redo"
+msgstr "পুনরায় করুন"
+
+msgid "Cut"
+msgstr "কাট"
+
+msgid "Copy"
+msgstr "কপি"
+
+msgid "Paste"
+msgstr "পেস্ট"
+
+msgid "Select All"
+msgstr "সব নির্বাচন করুন"
+
+msgid "Duplicate Line"
+msgstr "সারি ডুপ্লিকেট করুন"
+
+msgid "Find..."
+msgstr "খুঁজুন..."
+
+msgid "View"
+msgstr "দৃশ্য"
+
+msgid "Line Numbers"
+msgstr "সারি নম্বর"
+
+msgid "Zoom In"
+msgstr "বড় করুন"
+
+msgid "Zoom Out"
+msgstr "ছোট করুন"
+
+msgid "Actual Size"
+msgstr "আসল আকার"
+
+msgid "Theme: System"
+msgstr "থিম: সিস্টেম"
+
+msgid "Theme: Light"
+msgstr "থিম: হালকা"
+
+msgid "Theme: Dark"
+msgstr "থিম: গাঢ়"
+
+msgid "Theme: Live Monet"
+msgstr "থিম: লাইভ মনেট"
+
+msgid "All Files"
+msgstr "সব ফাইল"
+
+msgid "Source & Text Files"
+msgstr "সোর্স ও টেক্সট ফাইল"
+
+msgid "Save File"
+msgstr "ফাইল সংরক্ষণ করুন"
+
+msgid "Open Files"
+msgstr "ফাইলসমূহ খুলুন"
+
+msgid "Open File"
+msgstr "ফাইল খুলুন"
+

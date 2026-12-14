@@ -1,0 +1,148 @@
+# VAXP Text Editor — Central Kurdish Translation (ckb_IQ)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: ckb_IQ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Text Editor"
+msgstr "دەستکاریکەری دەق"
+
+msgid "Opened"
+msgstr "کرایەوە"
+
+msgid "Open failed"
+msgstr "کردنەوە سەرکەوتوو نەبوو"
+
+msgid "Saved"
+msgstr "پاشەکەوت کرا"
+
+msgid "Save failed"
+msgstr "پاشەکەوتکردن سەرکەوتوو نەبوو"
+
+msgid "Find:"
+msgstr "گەڕان:"
+
+msgid "Type to search..."
+msgstr "بۆ گەڕان بنووسە..."
+
+msgid "No matches"
+msgstr "هیچ هاوتایەک نییە"
+
+msgid "Prev"
+msgstr "پێشوو"
+
+msgid "Next"
+msgstr "دواتر"
+
+msgid "Done"
+msgstr "تەواو"
+
+msgid "Ln {line}, Col {col}"
+msgstr "هێڵ {line}، ستوون {col}"
+
+msgid "({count} selected)"
+msgstr "({count} دیاریکراو)"
+
+msgid "Tabs: {count}"
+msgstr "تاب: {count}"
+
+msgid "Spaces: {count}"
+msgstr "بۆشایی: {count}"
+
+msgid "Plain Text"
+msgstr "دەقی سادە"
+
+msgid "File"
+msgstr "پەڕگە"
+
+msgid "New Tab"
+msgstr "تابی نوێ"
+
+msgid "Open File..."
+msgstr "کردنەوەی پەڕگە..."
+
+msgid "Save"
+msgstr "پاشەکەوتکردن"
+
+msgid "Save As..."
+msgstr "پاشەکەوتکردن وەک..."
+
+msgid "Close Tab"
+msgstr "داخستنی تاب"
+
+msgid "Quit"
+msgstr "دەرچوون"
+
+msgid "Edit"
+msgstr "دەستکاری"
+
+msgid "Undo"
+msgstr "پاشگەزبوونەوە"
+
+msgid "Redo"
+msgstr "دووبارەکردنەوە"
+
+msgid "Cut"
+msgstr "بڕین"
+
+msgid "Copy"
+msgstr "لەبەرگرتنەوە"
+
+msgid "Paste"
+msgstr "لکاندن"
+
+msgid "Select All"
+msgstr "دیاریکردنی هەمووی"
+
+msgid "Duplicate Line"
+msgstr "دووبارەکردنەوەی هێڵ"
+
+msgid "Find..."
+msgstr "گەڕان..."
+
+msgid "View"
+msgstr "پیشاندان"
+
+msgid "Line Numbers"
+msgstr "ژمارەی هێڵەکان"
+
+msgid "Zoom In"
+msgstr "گەورەکردن"
+
+msgid "Zoom Out"
+msgstr "بچووککردنەوە"
+
+msgid "Actual Size"
+msgstr "قەبارەی ڕاستەقینە"
+
+msgid "Theme: System"
+msgstr "ڕووکار: سیستەم"
+
+msgid "Theme: Light"
+msgstr "ڕووکار: ڕووناک"
+
+msgid "Theme: Dark"
+msgstr "ڕووکار: تاریک"
+
+msgid "Theme: Live Monet"
+msgstr "ڕووکار: مۆنێتی زیندوو"
+
+msgid "All Files"
+msgstr "هەموو پەڕگەکان"
+
+msgid "Source & Text Files"
+msgstr "پەڕگەکانی کۆد و دەق"
+
+msgid "Save File"
+msgstr "پاشەکەوتکردنی پەڕگە"
+
+msgid "Open Files"
+msgstr "کردنەوەی پەڕگەکان"
+
+msgid "Open File"
+msgstr "کردنەوەی پەڕگە"
+

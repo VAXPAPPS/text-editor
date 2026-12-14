@@ -1,0 +1,156 @@
+# VAXP Text Editor — Arabic Translation (ar)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+# Application & Window
+msgid "Text Editor"
+msgstr "محرر النصوص"
+
+# Status Notices
+msgid "Opened"
+msgstr "تم الفتح"
+
+msgid "Open failed"
+msgstr "فشل الفتح"
+
+msgid "Saved"
+msgstr "تم الحفظ"
+
+msgid "Save failed"
+msgstr "فشل الحفظ"
+
+# Find Bar
+msgid "Find:"
+msgstr "بحث:"
+
+msgid "Type to search..."
+msgstr "اكتب للبحث..."
+
+msgid "No matches"
+msgstr "لا توجد نتائج"
+
+msgid "Prev"
+msgstr "السابق"
+
+msgid "Next"
+msgstr "التالي"
+
+msgid "Done"
+msgstr "تم"
+
+# Status Bar
+msgid "Ln {line}, Col {col}"
+msgstr "سطر {line}، عمود {col}"
+
+msgid "({count} selected)"
+msgstr "({count} محدد)"
+
+msgid "Tabs: {count}"
+msgstr "تبويب: {count}"
+
+msgid "Spaces: {count}"
+msgstr "مسافات: {count}"
+
+msgid "Plain Text"
+msgstr "نص عادي"
+
+# Global Menu — File
+msgid "File"
+msgstr "ملف"
+
+msgid "New Tab"
+msgstr "تبويب جديد"
+
+msgid "Open File..."
+msgstr "فتح ملف..."
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Save As..."
+msgstr "حفظ باسم..."
+
+msgid "Close Tab"
+msgstr "إغلاق التبويب"
+
+msgid "Quit"
+msgstr "إنهاء"
+
+# Global Menu — Edit
+msgid "Edit"
+msgstr "تحرير"
+
+msgid "Undo"
+msgstr "تراجع"
+
+msgid "Redo"
+msgstr "إعادة"
+
+msgid "Cut"
+msgstr "قص"
+
+msgid "Copy"
+msgstr "نسخ"
+
+msgid "Paste"
+msgstr "لصق"
+
+msgid "Select All"
+msgstr "تحديد الكل"
+
+msgid "Duplicate Line"
+msgstr "تكرار السطر"
+
+msgid "Find..."
+msgstr "بحث..."
+
+# Global Menu — View
+msgid "View"
+msgstr "عرض"
+
+msgid "Line Numbers"
+msgstr "أرقام الأسطر"
+
+msgid "Zoom In"
+msgstr "تكبير"
+
+msgid "Zoom Out"
+msgstr "تصغير"
+
+msgid "Actual Size"
+msgstr "الحجم الفعلي"
+
+msgid "Theme: System"
+msgstr "السمة: النظام"
+
+msgid "Theme: Light"
+msgstr "السمة: فاتح"
+
+msgid "Theme: Dark"
+msgstr "السمة: داكن"
+
+msgid "Theme: Live Monet"
+msgstr "السمة: ديناميكي"
+
+# File Dialogs
+msgid "All Files"
+msgstr "جميع الملفات"
+
+msgid "Source & Text Files"
+msgstr "ملفات الشيفرة والنصوص"
+
+msgid "Save File"
+msgstr "حفظ الملف"
+
+msgid "Open Files"
+msgstr "فتح ملفات"
+
+msgid "Open File"
+msgstr "فتح ملف"
+

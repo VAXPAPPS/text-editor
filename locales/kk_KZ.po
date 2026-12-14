@@ -1,0 +1,148 @@
+# VAXP Text Editor — Kazakh Translation (kk_KZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: kk_KZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Text Editor"
+msgstr "Мәтін редакторы"
+
+msgid "Opened"
+msgstr "Ашылды"
+
+msgid "Open failed"
+msgstr "Ашу сәтсіз аяқталды"
+
+msgid "Saved"
+msgstr "Сақталды"
+
+msgid "Save failed"
+msgstr "Сақтау сәтсіз аяқталды"
+
+msgid "Find:"
+msgstr "Табу:"
+
+msgid "Type to search..."
+msgstr "Іздеу үшін теріңіз..."
+
+msgid "No matches"
+msgstr "Сәйкестік жоқ"
+
+msgid "Prev"
+msgstr "Алдыңғы"
+
+msgid "Next"
+msgstr "Келесі"
+
+msgid "Done"
+msgstr "Дайын"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Жол {line}, Баған {col}"
+
+msgid "({count} selected)"
+msgstr "({count} таңдалды)"
+
+msgid "Tabs: {count}"
+msgstr "Табуляция: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Бос орын: {count}"
+
+msgid "Plain Text"
+msgstr "Қарапайым мәтін"
+
+msgid "File"
+msgstr "Файл"
+
+msgid "New Tab"
+msgstr "Жаңа қойынды"
+
+msgid "Open File..."
+msgstr "Файлды ашу..."
+
+msgid "Save"
+msgstr "Сақтау"
+
+msgid "Save As..."
+msgstr "Басқаша сақтау..."
+
+msgid "Close Tab"
+msgstr "Қойындыны жабу"
+
+msgid "Quit"
+msgstr "Шығу"
+
+msgid "Edit"
+msgstr "Өңдеу"
+
+msgid "Undo"
+msgstr "Болдырмау"
+
+msgid "Redo"
+msgstr "Қайталау"
+
+msgid "Cut"
+msgstr "Қию"
+
+msgid "Copy"
+msgstr "Көшіру"
+
+msgid "Paste"
+msgstr "Қою"
+
+msgid "Select All"
+msgstr "Барлығын таңдау"
+
+msgid "Duplicate Line"
+msgstr "Жолды көшірмелеу"
+
+msgid "Find..."
+msgstr "Табу..."
+
+msgid "View"
+msgstr "Көрініс"
+
+msgid "Line Numbers"
+msgstr "Жол нөмірлері"
+
+msgid "Zoom In"
+msgstr "Үлкейту"
+
+msgid "Zoom Out"
+msgstr "Кішірейту"
+
+msgid "Actual Size"
+msgstr "Нақты өлшемі"
+
+msgid "Theme: System"
+msgstr "Тақырып: Жүйе"
+
+msgid "Theme: Light"
+msgstr "Тақырып: Жарық"
+
+msgid "Theme: Dark"
+msgstr "Тақырып: Қараңғы"
+
+msgid "Theme: Live Monet"
+msgstr "Тақырып: Жанды Monet"
+
+msgid "All Files"
+msgstr "Барлық файлдар"
+
+msgid "Source & Text Files"
+msgstr "Бастапқы код және мәтін файлдары"
+
+msgid "Save File"
+msgstr "Файлды сақтау"
+
+msgid "Open Files"
+msgstr "Файлдарды ашу"
+
+msgid "Open File"
+msgstr "Файлды ашу"
+

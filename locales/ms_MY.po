@@ -1,0 +1,148 @@
+# VAXP Text Editor — Malay Translation (ms_MY)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: ms_MY\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Text Editor"
+msgstr "Penyunting Teks"
+
+msgid "Opened"
+msgstr "Dibuka"
+
+msgid "Open failed"
+msgstr "Gagal dibuka"
+
+msgid "Saved"
+msgstr "Disimpan"
+
+msgid "Save failed"
+msgstr "Gagal disimpan"
+
+msgid "Find:"
+msgstr "Cari:"
+
+msgid "Type to search..."
+msgstr "Taip untuk mencari..."
+
+msgid "No matches"
+msgstr "Tiada padanan"
+
+msgid "Prev"
+msgstr "Sebelumnya"
+
+msgid "Next"
+msgstr "Seterusnya"
+
+msgid "Done"
+msgstr "Selesai"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Brs {line}, Laj {col}"
+
+msgid "({count} selected)"
+msgstr "({count} dipilih)"
+
+msgid "Tabs: {count}"
+msgstr "Tab: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Ruang: {count}"
+
+msgid "Plain Text"
+msgstr "Teks Biasa"
+
+msgid "File"
+msgstr "Fail"
+
+msgid "New Tab"
+msgstr "Tab Baharu"
+
+msgid "Open File..."
+msgstr "Buka Fail..."
+
+msgid "Save"
+msgstr "Simpan"
+
+msgid "Save As..."
+msgstr "Simpan Sebagai..."
+
+msgid "Close Tab"
+msgstr "Tutup Tab"
+
+msgid "Quit"
+msgstr "Keluar"
+
+msgid "Edit"
+msgstr "Sunting"
+
+msgid "Undo"
+msgstr "Buat Asal"
+
+msgid "Redo"
+msgstr "Buat Semula"
+
+msgid "Cut"
+msgstr "Potong"
+
+msgid "Copy"
+msgstr "Salin"
+
+msgid "Paste"
+msgstr "Tampal"
+
+msgid "Select All"
+msgstr "Pilih Semua"
+
+msgid "Duplicate Line"
+msgstr "Pendua Baris"
+
+msgid "Find..."
+msgstr "Cari..."
+
+msgid "View"
+msgstr "Paparan"
+
+msgid "Line Numbers"
+msgstr "Nombor Baris"
+
+msgid "Zoom In"
+msgstr "Zum Masuk"
+
+msgid "Zoom Out"
+msgstr "Zum Keluar"
+
+msgid "Actual Size"
+msgstr "Saiz Sebenar"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Cerah"
+
+msgid "Theme: Dark"
+msgstr "Tema: Gelap"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Monet Langsung"
+
+msgid "All Files"
+msgstr "Semua Fail"
+
+msgid "Source & Text Files"
+msgstr "Fail Sumber & Teks"
+
+msgid "Save File"
+msgstr "Simpan Fail"
+
+msgid "Open Files"
+msgstr "Buka Fail"
+
+msgid "Open File"
+msgstr "Buka Fail"
+

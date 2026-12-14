@@ -1,0 +1,148 @@
+# VAXP Text Editor — Croatian Translation (hr_HR)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: hr_HR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Text Editor"
+msgstr "Uređivač teksta"
+
+msgid "Opened"
+msgstr "Otvoreno"
+
+msgid "Open failed"
+msgstr "Otvaranje nije uspjelo"
+
+msgid "Saved"
+msgstr "Spremljeno"
+
+msgid "Save failed"
+msgstr "Spremanje nije uspjelo"
+
+msgid "Find:"
+msgstr "Traži:"
+
+msgid "Type to search..."
+msgstr "Upišite za pretraživanje..."
+
+msgid "No matches"
+msgstr "Nema podudaranja"
+
+msgid "Prev"
+msgstr "Prethodno"
+
+msgid "Next"
+msgstr "Sljedeće"
+
+msgid "Done"
+msgstr "Gotovo"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Red {line}, Stupac {col}"
+
+msgid "({count} selected)"
+msgstr "({count} odabrano)"
+
+msgid "Tabs: {count}"
+msgstr "Tabulatori: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Razmaci: {count}"
+
+msgid "Plain Text"
+msgstr "Obični tekst"
+
+msgid "File"
+msgstr "Datoteka"
+
+msgid "New Tab"
+msgstr "Nova kartica"
+
+msgid "Open File..."
+msgstr "Otvori datoteku..."
+
+msgid "Save"
+msgstr "Spremi"
+
+msgid "Save As..."
+msgstr "Spremi kao..."
+
+msgid "Close Tab"
+msgstr "Zatvori karticu"
+
+msgid "Quit"
+msgstr "Izlaz"
+
+msgid "Edit"
+msgstr "Uredi"
+
+msgid "Undo"
+msgstr "Poništi"
+
+msgid "Redo"
+msgstr "Ponovi"
+
+msgid "Cut"
+msgstr "Izreži"
+
+msgid "Copy"
+msgstr "Kopiraj"
+
+msgid "Paste"
+msgstr "Zalijepi"
+
+msgid "Select All"
+msgstr "Odaberi sve"
+
+msgid "Duplicate Line"
+msgstr "Dupliciraj redak"
+
+msgid "Find..."
+msgstr "Traži..."
+
+msgid "View"
+msgstr "Prikaz"
+
+msgid "Line Numbers"
+msgstr "Brojevi redaka"
+
+msgid "Zoom In"
+msgstr "Uvećaj"
+
+msgid "Zoom Out"
+msgstr "Umanji"
+
+msgid "Actual Size"
+msgstr "Stvarna veličina"
+
+msgid "Theme: System"
+msgstr "Tema: Sustav"
+
+msgid "Theme: Light"
+msgstr "Tema: Svijetla"
+
+msgid "Theme: Dark"
+msgstr "Tema: Tamna"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Živi Monet"
+
+msgid "All Files"
+msgstr "Sve datoteke"
+
+msgid "Source & Text Files"
+msgstr "Izvorne i tekstualne datoteke"
+
+msgid "Save File"
+msgstr "Spremi datoteku"
+
+msgid "Open Files"
+msgstr "Otvori datoteke"
+
+msgid "Open File"
+msgstr "Otvori datoteku"
+

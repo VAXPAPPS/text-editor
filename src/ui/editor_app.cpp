@@ -12,6 +12,7 @@
 #include "ui/code_canvas.hpp"
 #include "core/document.hpp"
 #include "core/global_menu_exporter.hpp"
+#include "core/i18n.hpp"
 #include "core/native_file_dialog.hpp"
 #include "core/syntax_highlighter.hpp"
 
@@ -46,6 +47,17 @@ namespace vtext {
 using namespace enki;
 
 namespace {
+
+WidgetPtr makeDirText(std::string s, TextStyle st, TextDirection dir) {
+    auto w = text(std::move(s), std::move(st));
+    w->text_direction = dir;
+    return w;
+}
+
+std::vector<WidgetPtr> maybeMirror(std::vector<WidgetPtr> items, bool rtl) {
+    if (rtl) std::reverse(items.begin(), items.end());
+    return items;
+}
 
 WidgetPtr makeCloseGlyph(Color color, float size = 9.0f) {
     return detail::canvasPainter({
@@ -193,6 +205,7 @@ public:
     SlotId key_down_slot_ = 0;
     SlotId text_input_slot_ = 0;
     SlotId resize_slot_ = 0;
+    SlotId locale_slot_ = 0;
     size_t frame_cb_ = 0;
 
     std::shared_ptr<Document> activeDoc() const {
@@ -216,6 +229,7 @@ public:
             .has_selection     = doc ? doc->hasSelection() : false,
             .show_line_numbers = show_line_numbers_,
             .theme_mode        = tmode,
+            .locale_tag        = i18n::current_tag(),
         };
     }
 
@@ -309,10 +323,10 @@ public:
             active_tab_ = static_cast<int>(tabs_.size()) - 1;
             resetCaretBlink();
             refreshFindMatches(false);
-            showNotice("Opened");
+            showNotice(i18n::tr("Opened"));
             setState([] {});
         } else {
-            showNotice("Open failed");
+            showNotice(i18n::tr("Open failed"));
             setState([] {});
         }
     }
@@ -354,9 +368,9 @@ public:
             return;
         }
         if (doc->save()) {
-            showNotice("Saved");
+            showNotice(i18n::tr("Saved"));
         } else {
-            showNotice("Save failed");
+            showNotice(i18n::tr("Save failed"));
         }
         setState([] {});
     }
@@ -650,6 +664,12 @@ public:
             });
         }
 
+        locale_slot_ = I18n::onLocaleChanged().connect([this](const Locale&) {
+            if (mounted()) {
+                setState([] {});
+            }
+        });
+
         global_menu_.start(buildMenuState());
 
         frame_cb_ = SchedulerBinding::instance().addFrameCallback([this]() {
@@ -689,9 +709,9 @@ public:
                     dialog_open_ = false;
                     if (save_res.has_value() && save_res->first && !save_res->second.empty()) {
                         if (save_res->first->saveAs(save_res->second)) {
-                            showNotice("Saved");
+                            showNotice(i18n::tr("Saved"));
                         } else {
-                            showNotice("Save failed");
+                            showNotice(i18n::tr("Save failed"));
                         }
                         setState([] {});
                     }
@@ -712,6 +732,10 @@ public:
 
     void dispose() override {
         global_menu_.stop();
+        if (locale_slot_ != 0) {
+            I18n::onLocaleChanged().disconnect(locale_slot_);
+            locale_slot_ = 0;
+        }
         if (frame_cb_ != 0) {
             SchedulerBinding::instance().removeFrameCallback(frame_cb_);
             frame_cb_ = 0;
@@ -736,6 +760,7 @@ public:
     // ── Pill Tab Bar (strictly bounded so Sovereign CSD buttons NEVER shift) ──
     WidgetPtr buildTabBar(const ThemeData& theme) {
         const bool is_dark = theme.is_dark;
+        const bool rtl = i18n::is_rtl();
         const int total_tabs = static_cast<int>(tabs_.size());
 
         // Sovereign CSD uses: 16px left spacer + ~98px right window controls (3x22px + 2x6px + 20px margins).
@@ -779,14 +804,21 @@ public:
 
         // Left '<' chevron when overflowed
         if (overflowed) {
-            const bool can_left = (tab_scroll_offset_ > 0);
+            const bool can_left = rtl ? (tab_scroll_offset_ < max_offset) : (tab_scroll_offset_ > 0);
             GestureDetectorProps left_gp;
             left_gp.hit_test_behavior = HitTestBehavior::Opaque;
             left_gp.cursor_type = can_left ? SystemCursor::Pointer : SystemCursor::Default;
-            left_gp.on_tap = [this]() {
-                if (tab_scroll_offset_ > 0) {
-                    tab_scroll_offset_--;
-                    setState([] {});
+            left_gp.on_tap = [this, rtl, max_offset]() {
+                if (rtl) {
+                    if (tab_scroll_offset_ < max_offset) {
+                        tab_scroll_offset_++;
+                        setState([] {});
+                    }
+                } else {
+                    if (tab_scroll_offset_ > 0) {
+                        tab_scroll_offset_--;
+                        setState([] {});
+                    }
                 }
             };
             left_gp.child = container({
@@ -800,6 +832,9 @@ public:
             });
             track_children.push_back(std::make_shared<GestureDetector>(left_gp));
         }
+
+        std::vector<WidgetPtr> tab_widgets;
+        tab_widgets.reserve(static_cast<size_t>(visible_count));
 
         for (int idx = tab_scroll_offset_; idx < tab_scroll_offset_ + visible_count; ++idx) {
             const bool is_active = (idx == active_tab_);
@@ -842,7 +877,9 @@ public:
                     .align = Alignment::Center,
                     .width = 20_px,
                     .height = 20_px,
-                    .margin = StyleInsets::only(0_px, 2_px, 0_px, 4_px),
+                    .margin = rtl
+                        ? StyleInsets::only(0_px, 4_px, 0_px, 2_px)
+                        : StyleInsets::only(0_px, 2_px, 0_px, 4_px),
                     .child = makeCloseGlyph(is_dark ? 0xFFAEB6C2 : 0xFF6E737D, 9.5f),
                 });
                 left_slot = std::make_shared<GestureDetector>(close_gp);
@@ -854,7 +891,7 @@ public:
                 .align_items = Align::Center,
                 .width = 100_pct,
                 .height = 100_pct,
-                .children = {
+                .children = maybeMirror({
                     left_slot,
                     container({
                         .clip_content = true,
@@ -863,7 +900,7 @@ public:
                         .height = 22_px,
                         .child = title_widget,
                     }),
-                },
+                }, rtl),
             });
 
             GestureDetectorProps tab_gp;
@@ -887,19 +924,31 @@ public:
                 .child = pill_content,
             });
 
-            track_children.push_back(std::make_shared<GestureDetector>(tab_gp));
+            tab_widgets.push_back(std::make_shared<GestureDetector>(tab_gp));
+        }
+
+        if (rtl) std::reverse(tab_widgets.begin(), tab_widgets.end());
+        for (auto& tw : tab_widgets) {
+            track_children.push_back(std::move(tw));
         }
 
         // Right '>' chevron when overflowed
         if (overflowed) {
-            const bool can_right = (tab_scroll_offset_ < max_offset);
+            const bool can_right = rtl ? (tab_scroll_offset_ > 0) : (tab_scroll_offset_ < max_offset);
             GestureDetectorProps right_gp;
             right_gp.hit_test_behavior = HitTestBehavior::Opaque;
             right_gp.cursor_type = can_right ? SystemCursor::Pointer : SystemCursor::Default;
-            right_gp.on_tap = [this, max_offset]() {
-                if (tab_scroll_offset_ < max_offset) {
-                    tab_scroll_offset_++;
-                    setState([] {});
+            right_gp.on_tap = [this, rtl, max_offset]() {
+                if (rtl) {
+                    if (tab_scroll_offset_ > 0) {
+                        tab_scroll_offset_--;
+                        setState([] {});
+                    }
+                } else {
+                    if (tab_scroll_offset_ < max_offset) {
+                        tab_scroll_offset_++;
+                        setState([] {});
+                    }
                 }
             };
             right_gp.child = container({
@@ -940,27 +989,31 @@ public:
             .align = Alignment::Center,
             .width = 28_px,
             .height = 28_px,
-            .margin = StyleInsets::only(0_px, 0_px, 0_px, 8_px),
+            .margin = rtl
+                ? StyleInsets::only(0_px, 8_px, 0_px, 0_px)
+                : StyleInsets::only(0_px, 0_px, 0_px, 8_px),
             .child = makePlusGlyph(is_dark ? 0xFFAEB6C2 : 0xFF6E737D, 13.0f),
         });
 
         return row({
             .align_items = Align::Center,
             .height = 100_pct,
-            .children = {
+            .children = maybeMirror({
                 tab_track,
                 std::make_shared<GestureDetector>(plus_gp),
-            },
+            }, rtl),
         });
     }
 
     // ── Inline Find Bar (Ctrl+F) ──
     WidgetPtr buildFindBar(const ThemeData& theme) {
         const bool is_dark = theme.is_dark;
+        const bool rtl = i18n::is_rtl();
+        const TextDirection dir = i18n::text_direction();
         std::string match_label = find_query_.empty()
-            ? "Type to search..."
+            ? i18n::tr("Type to search...")
             : (find_matches_.empty()
-                ? "No matches"
+                ? i18n::tr("No matches")
                 : (std::to_string(active_match_idx_ + 1) + " / " + std::to_string(find_matches_.size())));
 
         auto makeActionPill = [&](std::string lbl, std::function<void()> cb) -> WidgetPtr {
@@ -972,11 +1025,11 @@ public:
                 .color = is_dark ? 0x1AFFFFFF : 0x0F000000,
                 .border_radius = BorderRadius::circular(6.0f),
                 .padding = StyleInsets::symmetric(3_px, 8_px),
-                .child = text(lbl, {
+                .child = makeDirText(lbl, {
                     .color = theme.text,
                     .font_size = 11.5f,
                     .font_weight = FontWeight::Medium,
-                }),
+                }, dir),
             });
             return std::make_shared<GestureDetector>(gp);
         };
@@ -992,21 +1045,21 @@ public:
                 .align_items = Align::Center,
                 .width = 100_pct,
                 .height = 100_pct,
-                .children = {
+                .children = maybeMirror({
                     row({
                         .align_items = Align::Center,
                         .gap = 10.0f,
-                        .children = {
-                            text("Find:", {
+                        .children = maybeMirror({
+                            makeDirText(i18n::tr("Find:"), {
                                 .color = theme.disabled_text,
                                 .font_size = 12.0f,
                                 .font_weight = FontWeight::SemiBold,
-                            }),
+                            }, dir),
                             container({
                                 .color = is_dark ? 0xFF1C1C1E : 0xFFFFFFFF,
                                 .border_radius = BorderRadius::circular(7.0f),
                                 .border = Border(theme.accent, 1.0f),
-                                .align = Alignment::CenterLeft,
+                                .align = rtl ? Alignment::CenterRight : Alignment::CenterLeft,
                                 .width = 240_px,
                                 .height = 24_px,
                                 .padding = StyleInsets::symmetric(0_px, 8_px),
@@ -1015,38 +1068,38 @@ public:
                                     .font_size = 12.5f,
                                 }),
                             }),
-                            text(match_label, {
+                            makeDirText(match_label, {
                                 .color = theme.disabled_text,
                                 .font_size = 11.5f,
-                            }),
-                        },
+                            }, dir),
+                        }, rtl),
                     }),
                     row({
                         .align_items = Align::Center,
                         .gap = 6.0f,
-                        .children = {
-                            makeActionPill("Prev", [this]() {
+                        .children = maybeMirror({
+                            makeActionPill(i18n::tr("Prev"), [this]() {
                                 if (!find_matches_.empty()) {
                                     jumpToMatch(active_match_idx_ - 1);
                                     setState([] {});
                                 }
                             }),
-                            makeActionPill("Next", [this]() {
+                            makeActionPill(i18n::tr("Next"), [this]() {
                                 if (!find_matches_.empty()) {
                                     jumpToMatch(active_match_idx_ + 1);
                                     setState([] {});
                                 }
                             }),
-                            makeActionPill("Done", [this]() {
+                            makeActionPill(i18n::tr("Done"), [this]() {
                                 find_open_ = false;
                                 find_matches_.clear();
                                 active_match_idx_ = -1;
                                 resetCaretBlink();
                                 setState([] {});
                             }),
-                        },
+                        }, rtl),
                     }),
-                },
+                }, rtl),
             }),
         });
     }
@@ -1054,23 +1107,28 @@ public:
     // ── Bottom Status Bar (matches screenshot: "Ln 1, Col 1" | "Spaces: 4  C++  LF  UTF-8") ──
     WidgetPtr buildStatusBar(const ThemeData& theme) {
         auto doc = activeDoc();
+        const bool rtl = i18n::is_rtl();
         const size_t ln  = doc ? (doc->cursor().line + 1) : 1;
         const size_t col = doc ? (doc->cursor().col + 1) : 1;
         const size_t sel = doc ? doc->selectedCharCount() : 0;
 
-        std::string left_text = "Ln " + std::to_string(ln) + ", Col " + std::to_string(col);
+        const TextDirection dir = i18n::text_direction();
+        std::string left_text = i18n::tr("Ln {line}, Col {col}", {
+            {"line", std::to_string(ln)},
+            {"col", std::to_string(col)},
+        });
         if (sel > 0) {
-            left_text += "  (" + std::to_string(sel) + " selected)";
+            left_text += "  " + i18n::tr("({count} selected)", {{"count", std::to_string(sel)}});
         }
 
         const Color muted = theme.disabled_text;
 
         auto makeStatusItem = [&](std::string label, std::function<void()> on_click = nullptr) -> WidgetPtr {
-            WidgetPtr txt = text(std::move(label), {
+            WidgetPtr txt = makeDirText(std::move(label), {
                 .color = muted,
                 .font_size = 11.5f,
                 .font_weight = FontWeight::Medium,
-            });
+            }, dir);
             if (!on_click) return txt;
             GestureDetectorProps gp;
             gp.hit_test_behavior = HitTestBehavior::Opaque;
@@ -1086,21 +1144,25 @@ public:
         std::vector<WidgetPtr> left_items;
         left_items.push_back(makeStatusItem(left_text));
         if (!status_notice_.empty()) {
-            left_items.push_back(text("•  " + status_notice_, {
+            left_items.push_back(makeDirText("•  " + status_notice_, {
                 .color = theme.accent,
                 .font_size = 11.5f,
                 .font_weight = FontWeight::SemiBold,
-            }));
+            }, dir));
         }
 
+        const std::string lang_label = (!doc || doc->language() == Language::PlainText)
+            ? i18n::tr("Plain Text")
+            : std::string(languageDisplayName(doc->language()));
+
         std::vector<WidgetPtr> right_items = {
-            makeStatusItem(doc ? doc->indentLabel() : "Spaces: 4", [this]() {
+            makeStatusItem(doc ? doc->indentLabel() : i18n::tr("Spaces: {count}", {{"count", "4"}}), [this]() {
                 if (auto d = activeDoc()) {
                     d->cycleIndentMode();
                     setState([] {});
                 }
             }),
-            makeStatusItem(doc ? std::string(languageDisplayName(doc->language())) : "Plain Text", [this]() {
+            makeStatusItem(lang_label, [this]() {
                 if (auto d = activeDoc()) {
                     d->setLanguage(nextLanguage(d->language()));
                     setState([] {});
@@ -1132,18 +1194,18 @@ public:
                         .align_items = Align::Center,
                         .width = 100_pct,
                         .height = 100_pct,
-                        .children = {
+                        .children = maybeMirror({
                             row({
                                 .align_items = Align::Center,
                                 .gap = 10.0f,
-                                .children = std::move(left_items),
+                                .children = maybeMirror(std::move(left_items), rtl),
                             }),
                             row({
                                 .align_items = Align::Center,
                                 .gap = 14.0f,
-                                .children = std::move(right_items),
+                                .children = maybeMirror(std::move(right_items), rtl),
                             }),
-                        },
+                        }, rtl),
                     }),
                 }),
             },
@@ -1160,7 +1222,7 @@ public:
             }
 
             auto doc = activeDoc();
-            std::string win_title = doc ? doc->displayName() : "Text Editor";
+            std::string win_title = doc ? doc->displayName() : i18n::tr("Text Editor");
 
             std::vector<WidgetPtr> body_children;
             if (find_open_) {

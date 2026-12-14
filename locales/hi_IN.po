@@ -1,0 +1,148 @@
+# VAXP Text Editor — Hindi Translation (hi_IN)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Text Editor"
+msgstr "टेक्स्ट संपादक"
+
+msgid "Opened"
+msgstr "खोला गया"
+
+msgid "Open failed"
+msgstr "खोलने में विफल"
+
+msgid "Saved"
+msgstr "सहेजा गया"
+
+msgid "Save failed"
+msgstr "सहेजने में विफल"
+
+msgid "Find:"
+msgstr "खोजें:"
+
+msgid "Type to search..."
+msgstr "खोजने के लिए टाइप करें..."
+
+msgid "No matches"
+msgstr "कोई मिलान नहीं"
+
+msgid "Prev"
+msgstr "पिछला"
+
+msgid "Next"
+msgstr "अगला"
+
+msgid "Done"
+msgstr "पूर्ण"
+
+msgid "Ln {line}, Col {col}"
+msgstr "पंक्ति {line}, स्तंभ {col}"
+
+msgid "({count} selected)"
+msgstr "({count} चयनित)"
+
+msgid "Tabs: {count}"
+msgstr "टैब: {count}"
+
+msgid "Spaces: {count}"
+msgstr "स्पेस: {count}"
+
+msgid "Plain Text"
+msgstr "सादा पाठ"
+
+msgid "File"
+msgstr "फ़ाइल"
+
+msgid "New Tab"
+msgstr "नया टैब"
+
+msgid "Open File..."
+msgstr "फ़ाइल खोलें..."
+
+msgid "Save"
+msgstr "सहेजें"
+
+msgid "Save As..."
+msgstr "इस रूप में सहेजें..."
+
+msgid "Close Tab"
+msgstr "टैब बंद करें"
+
+msgid "Quit"
+msgstr "बाहर निकलें"
+
+msgid "Edit"
+msgstr "संपादन"
+
+msgid "Undo"
+msgstr "पूर्ववत करें"
+
+msgid "Redo"
+msgstr "फिर से करें"
+
+msgid "Cut"
+msgstr "काटें"
+
+msgid "Copy"
+msgstr "कॉपी करें"
+
+msgid "Paste"
+msgstr "पेस्ट करें"
+
+msgid "Select All"
+msgstr "सभी चुनें"
+
+msgid "Duplicate Line"
+msgstr "पंक्ति की प्रतिलिपि बनाएँ"
+
+msgid "Find..."
+msgstr "खोजें..."
+
+msgid "View"
+msgstr "दृश्य"
+
+msgid "Line Numbers"
+msgstr "पंक्ति संख्याएँ"
+
+msgid "Zoom In"
+msgstr "ज़ूम इन"
+
+msgid "Zoom Out"
+msgstr "ज़ूम आउट"
+
+msgid "Actual Size"
+msgstr "वास्तविक आकार"
+
+msgid "Theme: System"
+msgstr "थीम: सिस्टम"
+
+msgid "Theme: Light"
+msgstr "थीम: हल्का"
+
+msgid "Theme: Dark"
+msgstr "थीम: गहरा"
+
+msgid "Theme: Live Monet"
+msgstr "थीम: लाइव मोनेट"
+
+msgid "All Files"
+msgstr "सभी फ़ाइलें"
+
+msgid "Source & Text Files"
+msgstr "स्रोत और टेक्स्ट फ़ाइलें"
+
+msgid "Save File"
+msgstr "फ़ाइल सहेजें"
+
+msgid "Open Files"
+msgstr "फ़ाइलें खोलें"
+
+msgid "Open File"
+msgstr "फ़ाइल खोलें"
+

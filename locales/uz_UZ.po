@@ -1,0 +1,148 @@
+# VAXP Text Editor — Uzbek Translation (uz_UZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: uz_UZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Text Editor"
+msgstr "Matn muharriri"
+
+msgid "Opened"
+msgstr "Ochildi"
+
+msgid "Open failed"
+msgstr "Ochib bo'lmadi"
+
+msgid "Saved"
+msgstr "Saqlandi"
+
+msgid "Save failed"
+msgstr "Saqlab bo'lmadi"
+
+msgid "Find:"
+msgstr "Topish:"
+
+msgid "Type to search..."
+msgstr "Qidirish uchun yozing..."
+
+msgid "No matches"
+msgstr "Moslik topilmadi"
+
+msgid "Prev"
+msgstr "Oldingi"
+
+msgid "Next"
+msgstr "Keyingi"
+
+msgid "Done"
+msgstr "Tayyor"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Qator {line}, Ustun {col}"
+
+msgid "({count} selected)"
+msgstr "({count} tanlandi)"
+
+msgid "Tabs: {count}"
+msgstr "Tab: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Bo'shliq: {count}"
+
+msgid "Plain Text"
+msgstr "Oddiy matn"
+
+msgid "File"
+msgstr "Fayl"
+
+msgid "New Tab"
+msgstr "Yangi varaq"
+
+msgid "Open File..."
+msgstr "Faylni ochish..."
+
+msgid "Save"
+msgstr "Saqlash"
+
+msgid "Save As..."
+msgstr "Boshqacha saqlash..."
+
+msgid "Close Tab"
+msgstr "Varaqni yopish"
+
+msgid "Quit"
+msgstr "Chiqish"
+
+msgid "Edit"
+msgstr "Tahrirlash"
+
+msgid "Undo"
+msgstr "Bekor qilish"
+
+msgid "Redo"
+msgstr "Qaytarish"
+
+msgid "Cut"
+msgstr "Kesish"
+
+msgid "Copy"
+msgstr "Nusxalash"
+
+msgid "Paste"
+msgstr "Qo'yish"
+
+msgid "Select All"
+msgstr "Barchasini tanlash"
+
+msgid "Duplicate Line"
+msgstr "Qatorni nusxalash"
+
+msgid "Find..."
+msgstr "Topish..."
+
+msgid "View"
+msgstr "Ko'rinish"
+
+msgid "Line Numbers"
+msgstr "Qator raqamlari"
+
+msgid "Zoom In"
+msgstr "Kattalashtirish"
+
+msgid "Zoom Out"
+msgstr "Kichiklashtirish"
+
+msgid "Actual Size"
+msgstr "Haqiqiy o'lcham"
+
+msgid "Theme: System"
+msgstr "Mavzu: Tizim"
+
+msgid "Theme: Light"
+msgstr "Mavzu: Yorug'"
+
+msgid "Theme: Dark"
+msgstr "Mavzu: Qorong'i"
+
+msgid "Theme: Live Monet"
+msgstr "Mavzu: Jonli Monet"
+
+msgid "All Files"
+msgstr "Barcha fayllar"
+
+msgid "Source & Text Files"
+msgstr "Manba va matn fayllari"
+
+msgid "Save File"
+msgstr "Faylni saqlash"
+
+msgid "Open Files"
+msgstr "Fayllarni ochish"
+
+msgid "Open File"
+msgstr "Faylni ochish"
+

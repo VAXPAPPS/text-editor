@@ -1,0 +1,148 @@
+# VAXP Text Editor — Slovak Translation (sk_SK)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "Text Editor"
+msgstr "Textový editor"
+
+msgid "Opened"
+msgstr "Otvorené"
+
+msgid "Open failed"
+msgstr "Otvorenie zlyhalo"
+
+msgid "Saved"
+msgstr "Uložené"
+
+msgid "Save failed"
+msgstr "Uloženie zlyhalo"
+
+msgid "Find:"
+msgstr "Nájsť:"
+
+msgid "Type to search..."
+msgstr "Píšte pre vyhľadávanie..."
+
+msgid "No matches"
+msgstr "Žiadne zhody"
+
+msgid "Prev"
+msgstr "Predchádzajúci"
+
+msgid "Next"
+msgstr "Ďalší"
+
+msgid "Done"
+msgstr "Hotovo"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Riadok {line}, Stĺp. {col}"
+
+msgid "({count} selected)"
+msgstr "({count} vybratých)"
+
+msgid "Tabs: {count}"
+msgstr "Tabulátory: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Medzery: {count}"
+
+msgid "Plain Text"
+msgstr "Obyčajný text"
+
+msgid "File"
+msgstr "Súbor"
+
+msgid "New Tab"
+msgstr "Nová karta"
+
+msgid "Open File..."
+msgstr "Otvoriť súbor..."
+
+msgid "Save"
+msgstr "Uložiť"
+
+msgid "Save As..."
+msgstr "Uložiť ako..."
+
+msgid "Close Tab"
+msgstr "Zavrieť kartu"
+
+msgid "Quit"
+msgstr "Ukončiť"
+
+msgid "Edit"
+msgstr "Upraviť"
+
+msgid "Undo"
+msgstr "Späť"
+
+msgid "Redo"
+msgstr "Znova"
+
+msgid "Cut"
+msgstr "Vystrihnúť"
+
+msgid "Copy"
+msgstr "Kopírovať"
+
+msgid "Paste"
+msgstr "Prilepiť"
+
+msgid "Select All"
+msgstr "Vybrať všetko"
+
+msgid "Duplicate Line"
+msgstr "Duplikovať riadok"
+
+msgid "Find..."
+msgstr "Nájsť..."
+
+msgid "View"
+msgstr "Zobraziť"
+
+msgid "Line Numbers"
+msgstr "Čísla riadkov"
+
+msgid "Zoom In"
+msgstr "Priblížiť"
+
+msgid "Zoom Out"
+msgstr "Oddialiť"
+
+msgid "Actual Size"
+msgstr "Skutočná veľkosť"
+
+msgid "Theme: System"
+msgstr "Téma: Systémová"
+
+msgid "Theme: Light"
+msgstr "Téma: Svetlá"
+
+msgid "Theme: Dark"
+msgstr "Téma: Tmavá"
+
+msgid "Theme: Live Monet"
+msgstr "Téma: Živý Monet"
+
+msgid "All Files"
+msgstr "Všetky súbory"
+
+msgid "Source & Text Files"
+msgstr "Zdrojové a textové súbory"
+
+msgid "Save File"
+msgstr "Uložiť súbor"
+
+msgid "Open Files"
+msgstr "Otvoriť súbory"
+
+msgid "Open File"
+msgstr "Otvoriť súbor"
+

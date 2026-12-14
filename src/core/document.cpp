@@ -2,6 +2,7 @@
 /// @brief Multi-line UTF-8 text document implementation.
 
 #include "core/document.hpp"
+#include "core/i18n.hpp"
 
 #include <algorithm>
 #include <cctype>
@@ -145,8 +146,8 @@ void Document::cycleIndentMode() {
 }
 
 std::string Document::indentLabel() const {
-    if (use_tabs_) return "Tabs: " + std::to_string(tab_width_);
-    return "Spaces: " + std::to_string(tab_width_);
+    if (use_tabs_) return i18n::tr("Tabs: {count}", {{"count", std::to_string(tab_width_)}});
+    return i18n::tr("Spaces: {count}", {{"count", std::to_string(tab_width_)}});
 }
 
 const std::string& Document::lineAt(size_t idx) const {

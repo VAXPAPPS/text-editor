@@ -1,0 +1,148 @@
+# VAXP Text Editor — Romanian Translation (ro_RO)
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor 0.1.0\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100>0 && n%100<20)) ? 1 : 2);\n"
+
+msgid "Text Editor"
+msgstr "Editor de text"
+
+msgid "Opened"
+msgstr "Deschis"
+
+msgid "Open failed"
+msgstr "Deschiderea a eșuat"
+
+msgid "Saved"
+msgstr "Salvat"
+
+msgid "Save failed"
+msgstr "Salvarea a eșuat"
+
+msgid "Find:"
+msgstr "Caută:"
+
+msgid "Type to search..."
+msgstr "Tastează pentru a căuta..."
+
+msgid "No matches"
+msgstr "Nicio potrivire"
+
+msgid "Prev"
+msgstr "Anterior"
+
+msgid "Next"
+msgstr "Următor"
+
+msgid "Done"
+msgstr "Gata"
+
+msgid "Ln {line}, Col {col}"
+msgstr "Linia {line}, Col {col}"
+
+msgid "({count} selected)"
+msgstr "({count} selectate)"
+
+msgid "Tabs: {count}"
+msgstr "Taburi: {count}"
+
+msgid "Spaces: {count}"
+msgstr "Spații: {count}"
+
+msgid "Plain Text"
+msgstr "Text simplu"
+
+msgid "File"
+msgstr "Fișier"
+
+msgid "New Tab"
+msgstr "Filă nouă"
+
+msgid "Open File..."
+msgstr "Deschide fișier..."
+
+msgid "Save"
+msgstr "Salvează"
+
+msgid "Save As..."
+msgstr "Salvează ca..."
+
+msgid "Close Tab"
+msgstr "Închide fila"
+
+msgid "Quit"
+msgstr "Ieșire"
+
+msgid "Edit"
+msgstr "Editare"
+
+msgid "Undo"
+msgstr "Anulează"
+
+msgid "Redo"
+msgstr "Refă"
+
+msgid "Cut"
+msgstr "Taie"
+
+msgid "Copy"
+msgstr "Copiază"
+
+msgid "Paste"
+msgstr "Lipește"
+
+msgid "Select All"
+msgstr "Selectează tot"
+
+msgid "Duplicate Line"
+msgstr "Duplică linia"
+
+msgid "Find..."
+msgstr "Caută..."
+
+msgid "View"
+msgstr "Vizualizare"
+
+msgid "Line Numbers"
+msgstr "Numere de linie"
+
+msgid "Zoom In"
+msgstr "Mărește"
+
+msgid "Zoom Out"
+msgstr "Micșorează"
+
+msgid "Actual Size"
+msgstr "Dimensiune reală"
+
+msgid "Theme: System"
+msgstr "Temă: Sistem"
+
+msgid "Theme: Light"
+msgstr "Temă: Luminoasă"
+
+msgid "Theme: Dark"
+msgstr "Temă: Întunecată"
+
+msgid "Theme: Live Monet"
+msgstr "Temă: Monet dinamic"
+
+msgid "All Files"
+msgstr "Toate fișierele"
+
+msgid "Source & Text Files"
+msgstr "Fișiere sursă și text"
+
+msgid "Save File"
+msgstr "Salvează fișierul"
+
+msgid "Open Files"
+msgstr "Deschide fișiere"
+
+msgid "Open File"
+msgstr "Deschide fișier"
+
